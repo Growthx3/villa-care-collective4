@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="text-scale" content="scale">
+    <meta name="description"
+        content="Tehničko upravljanje vilama (Stewardship) u Dubrovniku: planirano preventivno održavanje (PPM), foto-zapisnici s mjerenjima, trijaža troškova, nadzor izvođača i registar opreme.">
+    <title>Tehničko upravljanje i preventivni nadzor | Villa Care Collective Dubrovnik</title>
+
+    <!-- SEO & Hreflang -->
+    <link rel="canonical" href="https://villacarecollective.com/usluge/tehnicko-upravljanje.html">
+    <link rel="alternate" hreflang="en" href="https://villacarecollective.com/services/property-stewardship.html">
+    <link rel="alternate" hreflang="hr" href="https://villacarecollective.com/usluge/tehnicko-upravljanje.html">
+    <link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/services/property-stewardship.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Tehničko upravljanje i preventivni nadzor | Villa Care Collective">
+    <meta property="og:description"
+        content="Planirano preventivno održavanje, strukturirani tehnički pregledi s foto-zapisnicima, kontrola kvalitete izvođača i mjesečna izvješća.">
+    <meta property="og:url" content="https://villacarecollective.com/usluge/tehnicko-upravljanje.html">
+    <meta property="og:image" content="https://villacarecollective.com/images/stewardship.jpg">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "name": "Tehničko upravljanje nekretninom i planirano preventivno održavanje",
+          "serviceType": "Tehnički nadzor imovine i upravljanje održavanjem",
+          "provider": {
+            "@type": "HomeAndConstructionBusiness",
+            "name": "Villa Care Collective",
+            "url": "https://villacarecollective.com/index-hr.html",
+            "email": "info@villacarecollective.com",
+            "areaServed": {
+              "@type": "AdministrativeArea",
+              "name": "Dubrovačko-neretvanska županija, Hrvatska"
+            }
+          },
+          "description": "Tjedni, mjesečni i sezonski programi preventivnog održavanja, registar opreme, foto-zapisnici, nadzor vanjskih izvođača i redovito izvješćivanje vlasnika.",
+          "url": "https://villacarecollective.com/usluge/tehnicko-upravljanje.html"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Početna", "item": "https://villacarecollective.com/index-hr.html" },
+            { "@type": "ListItem", "position": 2, "name": "Usluge", "item": "https://villacarecollective.com/index-hr.html#services" },
+            { "@type": "ListItem", "position": 3, "name": "Tehničko upravljanje", "item": "https://villacarecollective.com/usluge/tehnicko-upravljanje.html" }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap"
+        rel="stylesheet" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"
+        integrity="sha384-d+vyQ0dYcymoP8ndq2hW7FGC50nqGdXUEgoOUGxbbkAJwZqL7h+jKN0GGgn9hFDS"
+        crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"
+        integrity="sha384-poC0r6usQOX2Ayt/VGA+t81H6V3iN9L+Irz9iO8o+s0X20tLpzc9DOOtnKxhaQSE"
+        crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+    <div id="wrapper">
+        <!-- Header -->
+        <header class="header subpage-header">
+            <a href="#main-content" class="skip-link visually-hidden">Preskoči na glavni sadržaj</a>
+            <div class="holder">
+                <div class="header-block">
+                    <button type="button" class="mob-nav-icon" aria-label="Otvori navigacijski izbornik"
+                        aria-expanded="false" aria-controls="primary-nav">
+                        <span class="mob-nav-block"></span>
+                    </button>
+                    <div class="header-logo">
+                        <a href="../index-hr.html">Villa Care Collective</a>
+                    </div>
+                    <nav id="primary-nav" class="header-nav" aria-label="Glavna">
+                        <ul class="header-nav-list" role="list">
+                            <li><a href="../index-hr.html">Početna</a></li>
+                            <li><a href="../index-hr.html#philosophy">Filozofija</a></li>
+                        </ul>
+                        <ul class="header-nav-list" role="list">
+                            <li class="nav-dropdown">
+                                <button type="button" class="nav-dropdown-trigger" aria-expanded="false"
+                                    aria-controls="services-submenu" popovertarget="services-submenu"
+                                    aria-current="true">
+                                    <span>Usluge</span>
+                                    <span class="nav-dropdown-chevron" aria-hidden="true"></span>
+                                </button>
+                                <ul id="services-submenu" class="nav-submenu" role="list">
+                                    <li class="submenu-label">Usluge za vile</li>
+                                    <li><a href="sustavi-bazena-i-jacuzzija.html">Sustavi bazena i jacuzzija</a></li>
+                                    <li><a href="kljucni-mep-sustavi.html">Ključni MEP i HVAC sustavi</a></li>
+                                    <li><a href="zastita-procelja-i-krova.html">Zaštita pročelja i krova</a></li>
+                                    <li><a href="obalna-zastita.html">Obalna zaštita</a></li>
+                                    <li><a href="sigurnost-i-spremnost.html">Sigurnost i spremnost</a></li>
+                                    <li><a href="tehnicko-upravljanje.html" aria-current="page">Tehničko upravljanje</a></li>
+                                    <li class="submenu-divider" role="separator"></li>
+                                    <li class="submenu-label">Poslovni sektor</li>
+                                    <li><a href="komercijalni-objekti.html">Komercijalni objekti</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#contact">Kontakt</a></li>
+                        </ul>
+                    </nav>
+                    <div class="lang-switch">
+                        <a href="../services/property-stewardship.html">EN</a>
+                        <span class="sep">|</span>
+                        <a href="#" class="active" aria-current="true">HR</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main id="main-content" tabindex="-1">
+            <div class="holder">
+                <nav class="breadcrumb" aria-label="Putanja">
+                    <ol>
+                        <li><a href="../index-hr.html">Početna</a></li>
+                        <li><a href="../index-hr.html#services">Usluge</a></li>
+                        <li><span aria-current="page">Tehničko upravljanje</span></li>
+                    </ol>
+                </nav>
+            </div>
+
+            <!-- Hero -->
+            <section class="service-hero">
+                <div class="holder">
+                    <div class="service-hero-grid">
+                        <div>
+                            <div class="service-eyebrow">Stup usluge 06</div>
+                            <h1>Tehničko upravljanje i preventivni nadzor</h1>
+                            <p class="service-lead">
+                                Povremeno čuvanje ključeva otkriva problem tek kada šteta već nastane. Pravo tehničko
+                                upravljanje (Stewardship) zamjenjuje improvizirane popravke godišnjim planom
+                                preventivnog održavanja (PPM), preciznim mjernim zapisnicima, jasnom trijažom troškova i
+                                strogim nadzorom svakog izvođača u vašem objektu.
+                            </p>
+                            <div class="service-hero-actions">
+                                <a href="#contact" class="button">Dogovorite godišnje upravljanje</a>
+                                <a href="#stewardship-schedule" class="button-secondary">Ciklus izvješćivanja</a>
+                            </div>
+                        </div>
+                        <div class="service-hero-media">
+                            <img src="../images/stewardship.jpg"
+                                alt="Besprijekorno održavan eksterijer luksuzne obalne vile s bazenom u Dubrovniku"
+                                fetchpriority="high" width="682" height="1024">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Technical Benchmarks -->
+            <section class="metrics-strip" aria-label="Standardi upravljanja">
+                <div class="holder">
+                    <div class="metrics-grid">
+                        <div class="metric-item">
+                            <div class="metric-value">52 tjedna PPM</div>
+                            <div class="metric-label">Prilagođeni godišnji kalendar održavanja</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">3 razine trijaže</div>
+                            <div class="metric-label">Hitno / Uskoro / Praćenje za kontrolu budžeta</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">100 % Zapisano</div>
+                            <div class="metric-label">Mjerni podaci i fotografije s vremenom</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">Registar imovine</div>
+                            <div class="metric-label">Serijski brojevi, jamstva i povijest servisa</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Detailed Scope -->
+            <section class="service-section">
+                <div class="holder">
+                    <div class="section-header">
+                        <div class="service-eyebrow">Naš pristup upravljanju</div>
+                        <h2>Potpuna tehnička odgovornost za vlasnike na daljinu</h2>
+                        <p>
+                            Bilo da je vaša vila privatna obiteljska rezidencija ili vrhunski objekt za luksuzni najam,
+                            naš sustav čuva dugoročnu tržišnu vrijednost i jamči dolazak u besprijekorno spreman dom.
+                        </p>
+                    </div>
+
+                    <div class="scope-grid">
+                        <article class="scope-card">
+                            <div class="scope-num">01</div>
+                            <h3>Planirano preventivno održavanje (PPM)</h3>
+                            <p>Strukturirani 12-mjesečni tehnički kalendar prilagođen točnoj opremi, materijalima i rasporedu boravka u vili.</p>
+                            <ul class="scope-list">
+                                <li>Tjedne, dvotjedne, mjesečne i sezonske kontrolne liste za bazen/jacuzzi, MEP, ovojnicu i obalnu opremu</li>
+                                <li>Tehnička priprema objekta 72 sata prije dolaska vlasnika ili VIP gostiju</li>
+                                <li>Završno jesensko konzerviranje, postavljanje odvlaživanja i priprema za zimu</li>
+                            </ul>
+                        </article>
+
+                        <article class="scope-card">
+                            <div class="scope-num">02</div>
+                            <h3>Strukturirani pregledi i foto-zapisnici</h3>
+                            <p>Objektivna inženjerska očitanja umjesto općenitih poruka "sve je u redu".</p>
+                            <ul class="scope-list">
+                                <li>Evidencija kemije vode, očitanja vodomjera i brojila struje, tlakova u strojarnici i postotka vlage</li>
+                                <li>Fotografije visoke rezolucije s vremenskom oznakom iz strojarnica, s krovova i nakon izvedenih radova</li>
+                                <li>Pregledna mjesečna i kvartalna izvješća izravno na vaš email</li>
+                            </ul>
+                        </article>
+
+                        <article class="scope-card">
+                            <div class="scope-num">03</div>
+                            <h3>Trijaža problema i planiranje troškova</h3>
+                            <p>Jasno klasificirane tehničke preporuke kako bi vlasnik u svakom trenutku imao potpunu kontrolu nad ulaganjima.</p>
+                            <ul class="scope-list">
+                                <li><strong>Hitno:</strong> Neposredni rizici od prodora vode, kvara sigurnosti ili oštećenja opreme</li>
+                                <li><strong>Uskoro:</strong> Preventivna zamjena potrošnih dijelova (brtve, anode, pumpe) prije ljetne sezone</li>
+                                <li><strong>Praćenje:</strong> Estetske ili dugoročne stavke za planiranje budućeg budžeta</li>
+                            </ul>
+                        </article>
+
+                        <article class="scope-card">
+                            <div class="scope-num">04</div>
+                            <h3>Nadzor izvođača, kontrola kvalitete i registar</h3>
+                            <p>Zaštita vlasnika od nenadziranih radova, prenapuhanih ponuda i izgubljenih jamstvenih rokova.</p>
+                            <ul class="scope-list">
+                                <li>Prikupljanje i provjera ponuda, definiranje opsega radova i pratnja izvođača u objektu</li>
+                                <li>Tehnički nadzor izvedbe, zaštita interijera i detaljan pregled nedostataka (snagging) prije plaćanja</li>
+                                <li>Trajni digitalni Registar imovine s modelima, serijskim brojevima, uputama i rokovima jamstava</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Preventive Schedule Table -->
+            <section id="stewardship-schedule" class="service-section service-section-alt">
+                <div class="holder">
+                    <div class="section-header">
+                        <div class="service-eyebrow">Ciklus upravljanja</div>
+                        <h2>Raspored nadzora i izvješćivanja vlasnika</h2>
+                    </div>
+
+                    <div tabindex="0" role="region" aria-labelledby="stewardship-schedule-caption" class="table-wrapper">
+                        <table class="schedule-table"
+                            style="--label-2: 'Provedene aktivnosti'; --label-3: 'Kontrola kvalitete'; --label-4: 'Izvješće vlasniku';">
+                            <caption id="stewardship-schedule-caption">Godišnji program tehničkog upravljanja vilom</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Faza</th>
+                                    <th scope="col">Provedene aktivnosti</th>
+                                    <th scope="col">Kontrola kvalitete</th>
+                                    <th scope="col">Izvješće vlasniku</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Početna snimka stanja</th>
+                                    <td>Detaljan tehnički pregled svih prostorija i strojarnica, označavanje ventila, popis serijskih brojeva</td>
+                                    <td>Mjerenje početnih tlakova, temperatura, vlage i kemije vode</td>
+                                    <td>Glavni Registar imovine i početna lista prioriteta (Hitno/Uskoro/Praćenje)</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Tjedno / dvotjedno</th>
+                                    <td>Redovni obilazak objekta, servis bazena/jacuzzija, očitanje brojila, kontrola vlage, odvoda i sigurnosti</td>
+                                    <td>Standardizirana digitalna lista provjere po točkama</td>
+                                    <td>Trenutačna obavijest o odstupanjima + arhiva posjeta</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Mjesečno</th>
+                                    <td>Izvršenje PPM zadataka, manji preventivni zahvati, nadzor vanjskih servisa i kontrola računa</td>
+                                    <td>Fotografski dokaz stanja "prije i poslije" svakog zahvata</td>
+                                    <td>Mjesečno izvršno izvješće i pregled otvorenih stavki</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Kvartalno / godišnje</th>
+                                    <td>Sezonsko otvaranje/zatvaranje, obnova zakonskih atesta, godišnja analiza životnog vijeka opreme</td>
+                                    <td>Direktorska tehnička revizija i provjera jamstava</td>
+                                    <td>Godišnji izvještaj o stanju imovine i prijedlog preventivnog budžeta</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ Accordion -->
+            <section class="service-section" aria-labelledby="stewardship-faq-heading">
+                <div class="holder">
+                    <div class="section-header">
+                        <div class="service-eyebrow">Česta pitanja</div>
+                        <h2 id="stewardship-faq-heading">Tehnička pitanja i odgovori</h2>
+                    </div>
+
+                    <div class="service-accordion">
+                        <details open>
+                            <summary>Po čemu se tehničko upravljanje razlikuje od agencije za najam ili domaćice?</summary>
+                            <div class="accordion-body">
+                                <p>Agencije i osoblje za čišćenje brinu o gostoprimstvu, posteljini i dočeku gostiju—ne o dijagnostici ekspanzijskog ventila dizalice topline, kalibraciji ORP sondi ili uočavanju odvajanja krovne hidroizolacije. Djelujemo u uskoj suradnji s vašim concierge ili booking timom kao vaš specijalizirani tehnički skrbnik.</p>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>Možete li nas zastupati pri primopredaji novogradnje i pregledu nedostataka u jamstvenom roku?</summary>
+                            <div class="accordion-body">
+                                <p>Da. Velik broj obalnih problema nastaje zbog neizbalansiranih strojarnica i skrivenih građevinskih nedostataka koji ostanu neprimijećeni prije isteka izvođačkog jamstva. Izrađujemo precizan tehnički troškovnik nedostataka, nadziremo otklanjanje i uspostavljamo Registar imovine od prvog dana.</p>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>Kako funkcionira odobravanje i obračun vanjskih specijalističkih popravaka?</summary>
+                            <div class="accordion-body">
+                                <p>Potpuno transparentno. Redovni pregledi i manja ugađanja uključeni su u ugovoreni paušal. Kada su potrebni rezervni dijelovi ili ovlašteni serviseri, definiramo hitnost, dostavljamo ponudu na vaše odobrenje (osim unaprijed dogovorenog praga za hitnu stabilizaciju), nadziremo izvedbu i potvrđujemo kvalitetu prije plaćanja.</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Related Services -->
+            <section class="service-section service-section-alt">
+                <div class="holder">
+                    <div class="section-header">
+                        <div class="service-eyebrow">Povezane usluge</div>
+                        <h2>Istražite ostale tehničke usluge</h2>
+                    </div>
+                    <div class="related-grid">
+                        <div class="service-card">
+                            <h3 class="service-title">Sustavi bazena i jacuzzija</h3>
+                            <p class="service-subtitle">Fotometrijska kemija vode, strojarnice infinity bazena, higijena jacuzzija i zimsko zatvaranje.</p>
+                            <a href="sustavi-bazena-i-jacuzzija.html" class="service-card-link">Detaljnije <span class="service-card-arrow" aria-hidden="true">→</span></a>
+                        </div>
+                        <div class="service-card">
+                            <h3 class="service-title">Sigurnost i spremnost</h3>
+                            <p class="service-subtitle">Provjere vatrodojave, testiranje zatvaranja vode i hitne intervencije.</p>
+                            <a href="sigurnost-i-spremnost.html" class="service-card-link">Detaljnije <span class="service-card-arrow" aria-hidden="true">→</span></a>
+                        </div>
+                        <div class="service-card">
+                            <h3 class="service-title">Komercijalni objekti</h3>
+                            <p class="service-subtitle">Strukturirano tehničko održavanje poslovnih zgrada, boutique hotela i komercijalnih prostora.</p>
+                            <a href="komercijalni-objekti.html" class="service-card-link">Detaljnije <span class="service-card-arrow" aria-hidden="true">→</span></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Consultation Inquiry -->
+            <section id="contact" class="join">
+                <div class="holder reveal">
+                    <h2>
+                        <div class="text-wrap">
+                            <div class="text-inner">Povjerite nam tehničku skrb o vašoj vili</div>
+                        </div>
+                    </h2>
+                    <div class="join-form">
+                        <div class="key-wrap">
+                            <div class="key"></div>
+                        </div>
+                        <form id="inquiryForm" action="https://formspree.io/f/xvzbbzez" method="POST">
+                            <input type="text" name="_gotcha" style="display:none" tabindex="-1" aria-hidden="true"
+                                autocomplete="off">
+                            <input type="hidden" name="_subject"
+                                value="Upit za tehnicko upravljanje - Villa Care Collective (HR)">
+                            <div class="input-box">
+                                <span class="input-item">
+                                    <label for="field-name" class="visually-hidden">Ime i prezime (obavezno)</label>
+                                    <input id="field-name" type="text" name="name" placeholder="ime i prezime"
+                                        autocomplete="name" data-error="name-error" required>
+                                    <span id="name-error" class="field-error">Molimo unesite ime i prezime.</span>
+                                </span>
+                                <span class="input-item">
+                                    <label for="field-email" class="visually-hidden">Email adresa (obavezno)</label>
+                                    <input id="field-email" type="email" name="email" placeholder="email"
+                                        autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false"
+                                        data-error="email-error" required>
+                                    <span id="email-error" class="field-error">Molimo unesite ispravnu email adresu.</span>
+                                </span>
+                                <span class="input-item">
+                                    <label for="field-location" class="visually-hidden">Lokacija vile</label>
+                                    <input id="field-location" type="text" name="location" placeholder="lokacija vile">
+                                </span>
+                                <span class="input-item">
+                                    <label for="field-phone" class="visually-hidden">Broj telefona</label>
+                                    <input id="field-phone" type="tel" name="phone" placeholder="broj telefona"
+                                        autocomplete="tel">
+                                </span>
+                                <span class="input-item select-item">
+                                    <label for="field-pool" class="visually-hidden">Opseg upravljanja</label>
+                                    <select id="field-pool" name="stewardship_scope">
+                                        <option value="" disabled selected>program upravljanja?</option>
+                                        <option value="Cjelogodišnje puno upravljanje">Cjelogodišnje puno upravljanje</option>
+                                        <option value="Zimski nadzor izvan sezone">Zimski nadzor izvan sezone</option>
+                                        <option value="Primopredaja novogradnje i snagging">Primopredaja novogradnje i snagging</option>
+                                    </select>
+                                </span>
+                                <span class="input-item">
+                                    <label for="field-message" class="visually-hidden">Poruka</label>
+                                    <input id="field-message" type="text" name="message" placeholder="poruka">
+                                </span>
+                            </div>
+                            <div class="form-button">
+                                <button class="button" type="submit">Zatražite tehničko savjetovanje</button>
+                                <div id="form-status" class="visually-hidden" aria-live="polite"></div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="holder">
+                <div class="footer-columns">
+                    <div>
+                        <div class="footer-brand-title">Villa Care Collective</div>
+                        <p class="footer-brand-desc">Inženjersko tehničko održavanje obalnih vila i komercijalnih objekata na području Dubrovnika i šire jadranske regije.</p>
+                        <a href="mailto:info@villacarecollective.com" class="footer-email">info@villacarecollective.com</a>
+                    </div>
+                    <nav aria-label="Usluge za vile">
+                        <div class="footer-col-heading">Usluge za vile</div>
+                        <ul class="footer-links" role="list">
+                            <li><a href="sustavi-bazena-i-jacuzzija.html">Sustavi bazena i jacuzzija</a></li>
+                            <li><a href="kljucni-mep-sustavi.html">Ključni MEP sustavi</a></li>
+                            <li><a href="zastita-procelja-i-krova.html">Zaštita pročelja i krova</a></li>
+                            <li><a href="obalna-zastita.html">Obalna zaštita</a></li>
+                            <li><a href="sigurnost-i-spremnost.html">Sigurnost i spremnost</a></li>
+                            <li><a href="tehnicko-upravljanje.html" aria-current="page">Tehničko upravljanje</a></li>
+                        </ul>
+                    </nav>
+                    <nav aria-label="Poslovni objekti i brošure">
+                        <div class="footer-col-heading">Poslovni i brošure</div>
+                        <ul class="footer-links" role="list">
+                            <li><a href="komercijalni-objekti.html">Komercijalni objekti</a></li>
+                            <li><a href="../Brochure/index-hr.html">Brošura usluga</a></li>
+                            <li><a href="../Brochure/slides-hr.html">Prezentacija metodologije</a></li>
+                        </ul>
+                    </nav>
+                    <nav aria-label="Navigacija tvrtke">
+                        <div class="footer-col-heading">Tvrtka</div>
+                        <ul class="footer-links" role="list">
+                            <li><a href="../index-hr.html">Početna</a></li>
+                            <li><a href="../index-hr.html#philosophy">Filozofija</a></li>
+                            <li><a href="../index-hr.html#services">Sve usluge</a></li>
+                            <li><a href="#contact">Kontakt</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="footer-bottom">
+                    <div class="footer-copy">
+                        <div class="copyright">Copyright © 2026 Villa Care Collective. Sva prava pridržana.</div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="../script.js" defer></script>
+</body>
+
+</html>

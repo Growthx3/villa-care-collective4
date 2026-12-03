@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Homepages -->
+  <url>
+    <loc>https://villacarecollective.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/index-hr.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://villacarecollective.com/index-hr.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/index-hr.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- 1. Pool & Jacuzzi Systems -->
+  <url>
+    <loc>https://villacarecollective.com/services/pool-and-jacuzzi-systems.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/services/pool-and-jacuzzi-systems.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/usluge/sustavi-bazena-i-jacuzzija.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/services/pool-and-jacuzzi-systems.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://villacarecollective.com/usluge/sustavi-bazena-i-jacuzzija.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/services/pool-and-jacuzzi-systems.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/usluge/sustavi-bazena-i-jacuzzija.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/services/pool-and-jacuzzi-systems.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 2. Core MEP Systems -->
+  <url>
+    <loc>https://villacarecollective.com/services/core-mep-systems.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/services/core-mep-systems.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/usluge/kljucni-mep-sustavi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/services/core-mep-systems.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://villacarecollective.com/usluge/kljucni-mep-sustavi.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/services/core-mep-systems.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/usluge/kljucni-mep-sustavi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/services/core-mep-systems.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 3. Building Envelope -->
+  <url>
+    <loc>https://villacarecollective.com/services/building-envelope.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/services/building-envelope.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/usluge/zastita-procelja-i-krova.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/services/building-envelope.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://villacarecollective.com/usluge/zastita-procelja-i-krova.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/services/building-envelope.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/usluge/zastita-procelja-i-krova.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/services/building-envelope.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 4. Coastal Protection -->
+  <url>
+    <loc>https://villacarecollective.com/services/coastal-protection.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/services/coastal-protection.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/usluge/obalna-zastita.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/services/coastal-protection.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://villacarecollective.com/usluge/obalna-zastita.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/services/coastal-protection.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/usluge/obalna-zastita.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/services/coastal-protection.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 5. Safety & Readiness -->
+  <url>
+    <loc>https://villacarecollective.com/services/safety-and-readiness.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/services/safety-and-readiness.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/usluge/sigurnost-i-spremnost.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/services/safety-and-readiness.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://villacarecollective.com/usluge/sigurnost-i-spremnost.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/services/safety-and-readiness.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/usluge/sigurnost-i-spremnost.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/services/safety-and-readiness.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 6. Property Stewardship -->
+  <url>
+    <loc>https://villacarecollective.com/services/property-stewardship.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/services/property-stewardship.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/usluge/tehnicko-upravljanje.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/services/property-stewardship.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://villacarecollective.com/usluge/tehnicko-upravljanje.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/services/property-stewardship.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/usluge/tehnicko-upravljanje.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/services/property-stewardship.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 7. Commercial Buildings Technical Maintenance -->
+  <url>
+    <loc>https://villacarecollective.com/services/commercial-buildings.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/services/commercial-buildings.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/usluge/komercijalni-objekti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/services/commercial-buildings.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://villacarecollective.com/usluge/komercijalni-objekti.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/services/commercial-buildings.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/usluge/komercijalni-objekti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/services/commercial-buildings.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Brochures -->
+  <url>
+    <loc>https://villacarecollective.com/Brochure/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/Brochure/index.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/Brochure/index-hr.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://villacarecollective.com/Brochure/index-hr.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://villacarecollective.com/Brochure/index.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://villacarecollective.com/Brochure/index-hr.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>

@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="text-scale" content="scale">
+    <meta name="description"
+        content="Obalna zaštita vila u Dubrovniku: kontrola korozije od morske soli, pasivizacija AISI 316 inoxa, antikorozivna zaštita vanjskih klima jedinica te kontrola vlage (45–55% RH) i plijesni.">
+    <title>Obalna zaštita od korozije i vlage | Villa Care Collective Dubrovnik</title>
+
+    <!-- SEO & Hreflang -->
+    <link rel="canonical" href="https://villacarecollective.com/usluge/obalna-zastita.html">
+    <link rel="alternate" hreflang="en" href="https://villacarecollective.com/services/coastal-protection.html">
+    <link rel="alternate" hreflang="hr" href="https://villacarecollective.com/usluge/obalna-zastita.html">
+    <link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/services/coastal-protection.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Obalna zaštita od korozije i vlage | Villa Care Collective">
+    <meta property="og:description"
+        content="Zaštita od oksidacije posolicom, održavanje pomorskog inoxa i aktivno odvlaživanje interijera izvan sezone u Dubrovniku.">
+    <meta property="og:url" content="https://villacarecollective.com/usluge/obalna-zastita.html">
+    <meta property="og:image" content="https://villacarecollective.com/images/coastal_protection.png">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "name": "Obalna zaštita od korozije i vlage",
+          "serviceType": "Antikorozivna zaštita na moru i kontrola mikroklime",
+          "provider": {
+            "@type": "HomeAndConstructionBusiness",
+            "name": "Villa Care Collective",
+            "url": "https://villacarecollective.com/index-hr.html",
+            "email": "info@villacarecollective.com",
+            "areaServed": {
+              "@type": "AdministrativeArea",
+              "name": "Dubrovačko-neretvanska županija, Hrvatska"
+            }
+          },
+          "description": "Kontrola korozije od posolice, pasivizacija nehrđajućeg čelika, zaštita vanjskih uređaja i precizno održavanje 45–55% relativne vlažnosti.",
+          "url": "https://villacarecollective.com/usluge/obalna-zastita.html"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Početna", "item": "https://villacarecollective.com/index-hr.html" },
+            { "@type": "ListItem", "position": 2, "name": "Usluge", "item": "https://villacarecollective.com/index-hr.html#services" },
+            { "@type": "ListItem", "position": 3, "name": "Obalna zaštita", "item": "https://villacarecollective.com/usluge/obalna-zastita.html" }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap"
+        rel="stylesheet" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"
+        integrity="sha384-d+vyQ0dYcymoP8ndq2hW7FGC50nqGdXUEgoOUGxbbkAJwZqL7h+jKN0GGgn9hFDS"
+        crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"
+        integrity="sha384-poC0r6usQOX2Ayt/VGA+t81H6V3iN9L+Irz9iO8o+s0X20tLpzc9DOOtnKxhaQSE"
+        crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+    <div id="wrapper">
+        <!-- Header -->
+        <header class="header subpage-header">
+            <a href="#main-content" class="skip-link visually-hidden">Preskoči na glavni sadržaj</a>
+            <div class="holder">
+                <div class="header-block">
+                    <button type="button" class="mob-nav-icon" aria-label="Otvori navigacijski izbornik"
+                        aria-expanded="false" aria-controls="primary-nav">
+                        <span class="mob-nav-block"></span>
+                    </button>
+                    <div class="header-logo">
+                        <a href="../index-hr.html">Villa Care Collective</a>
+                    </div>
+                    <nav id="primary-nav" class="header-nav" aria-label="Glavna">
+                        <ul class="header-nav-list" role="list">
+                            <li><a href="../index-hr.html">Početna</a></li>
+                            <li><a href="../index-hr.html#philosophy">Filozofija</a></li>
+                        </ul>
+                        <ul class="header-nav-list" role="list">
+                            <li class="nav-dropdown">
+                                <button type="button" class="nav-dropdown-trigger" aria-expanded="false"
+                                    aria-controls="services-submenu" popovertarget="services-submenu"
+                                    aria-current="true">
+                                    <span>Usluge</span>
+                                    <span class="nav-dropdown-chevron" aria-hidden="true"></span>
+                                </button>
+                                <ul id="services-submenu" class="nav-submenu" role="list">
+                                    <li class="submenu-label">Usluge za vile</li>
+                                    <li><a href="sustavi-bazena-i-jacuzzija.html">Sustavi bazena i jacuzzija</a></li>
+                                    <li><a href="kljucni-mep-sustavi.html">Ključni MEP i HVAC sustavi</a></li>
+                                    <li><a href="zastita-procelja-i-krova.html">Zaštita pročelja i krova</a></li>
+                                    <li><a href="obalna-zastita.html" aria-current="page">Obalna zaštita</a></li>
+                                    <li><a href="sigurnost-i-spremnost.html">Sigurnost i spremnost</a></li>
+                                    <li><a href="tehnicko-upravljanje.html">Tehničko upravljanje</a></li>
+                                    <li class="submenu-divider" role="separator"></li>
+                                    <li class="submenu-label">Poslovni sektor</li>
+                                    <li><a href="komercijalni-objekti.html">Komercijalni objekti</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#contact">Kontakt</a></li>
+                        </ul>
+                    </nav>
+                    <div class="lang-switch">
+                        <a href="../services/coastal-protection.html">EN</a>
+                        <span class="sep">|</span>
+                        <a href="#" class="active" aria-current="true">HR</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main id="main-content" tabindex="-1">
+            <div class="holder">
+                <nav class="breadcrumb" aria-label="Putanja">
+                    <ol>
+                        <li><a href="../index-hr.html">Početna</a></li>
+                        <li><a href="../index-hr.html#services">Usluge</a></li>
+                        <li><span aria-current="page">Obalna zaštita</span></li>
+                    </ol>
+                </nav>
+            </div>
+
+            <!-- Hero -->
+            <section class="service-hero">
+                <div class="holder">
+                    <div class="service-hero-grid">
+                        <div>
+                            <div class="service-eyebrow">Stup usluge 04</div>
+                            <h1>Zaštita od posolice, korozije i vlage</h1>
+                            <p class="service-lead">
+                                Prvi red uz more u Dubrovniku stavlja svaki metalni spoj, elektroničku karticu i
+                                interijer u agresivnu morsku korozivnu zonu C4–C5. Morski kloridi u nekoliko mjeseci
+                                izazivaju točkastu koroziju inoxa, dok zatvorene zimske grilje podižu unutarnju vlagu
+                                iznad 70 %. Naši protokoli sustavno neutraliziraju oba rizika.
+                            </p>
+                            <div class="service-hero-actions">
+                                <a href="#contact" class="button">Zatražite obalni pregled</a>
+                                <a href="#coastal-schedule" class="button-secondary">Matrica zaštite</a>
+                            </div>
+                        </div>
+                        <div class="service-hero-media">
+                            <img src="../images/coastal_protection.png"
+                                alt="Obalna vila na Jadranu zaštićena od morske posolice i zimske vlage"
+                                fetchpriority="high" width="640" height="640">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Technical Benchmarks -->
+            <section class="metrics-strip" aria-label="Parametri obalne zaštite">
+                <div class="holder">
+                    <div class="metrics-grid">
+                        <div class="metric-item">
+                            <div class="metric-value">45 – 55 % RH</div>
+                            <div class="metric-label">Ciljana unutarnja relativna vlažnost</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">AISI 316L</div>
+                            <div class="metric-label">Standard pomorskog nehrđajućeg čelika</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">Zona C5-M</div>
+                            <div class="metric-label">Protokol za morsku atmosferu</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">&lt; 14 °C TR</div>
+                            <div class="metric-label">Kontrola točke rosišta protiv plijesni</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Detailed Scope -->
+            <section class="service-section">
+                <div class="holder">
+                    <div class="section-header">
+                        <div class="service-eyebrow">Pomorski standard očuvanja</div>
+                        <h2>Zaustavljanje oksidacije i zimske vlage u korijenu</h2>
+                        <p>
+                            Klasično kopneno održavanje ostavlja vile uz more izloženima smeđim mrljama na ogradama,
+                            nagriženim lamelama klima-uređaja i ustajalom zraku u zatvorenim prostorijama. Štitimo i
+                            vanjsku opremu i unutarnju mikroklimu.
+                        </p>
+                    </div>
+
+                    <div class="scope-grid">
+                        <article class="scope-card">
+                            <div class="scope-num">01</div>
+                            <h3>Kontrola korozije od morske soli</h3>
+                            <p>Uklanjanje klorida prije nastanka galvanske i točkaste korozije na arhitektonskim metalnim elementima.</p>
+                            <ul class="scope-list">
+                                <li>Redovito ispiranje slatkom vodom i kemijska pasivizacija AISI 316 inox ograda, ljestvi bazena i okova</li>
+                                <li>Pranje i neutralna zaštita eloksirane te plastificirane aluminijske stolarije</li>
+                                <li>Nanošenje dielektričnih antikorozivnih sprejeva u vanjskim elektro-ormarićima, portafonima i motorima kapija</li>
+                                <li>Zamjena vijčane robe A2/304 pomorskim standardom A4/316 otpornim na more</li>
+                            </ul>
+                        </article>
+
+                        <article class="scope-card">
+                            <div class="scope-num">02</div>
+                            <h3>Zaštita vanjskih agregata i opreme</h3>
+                            <p>Produljenje radnog vijeka vanjskih klima-jedinica, bazenskih dizalica topline i ljetnih kuhinja.</p>
+                            <ul class="scope-list">
+                                <li>Niskotlačno ispiranje izmjenjivača topline od naslaga kristala soli</li>
+                                <li>Pregled i obnova antikorozivnih premaza lamela kondenzatora</li>
+                                <li>Konzerviranje inox elemenata vanjskih kuhinja, plamenika i zaštitnih navlaka</li>
+                                <li>Servis motora bioklimatskih pergola, senzora vjetra i zakretnih lamela</li>
+                            </ul>
+                        </article>
+
+                        <article class="scope-card">
+                            <div class="scope-num">03</div>
+                            <h3>Aktivno praćenje vlage i prevencija plijesni</h3>
+                            <p>Zaštita stolarije po mjeri, umjetnina, kože, madraca i kamenih suterena tijekom zimskog zatvaranja.</p>
+                            <ul class="scope-list">
+                                <li>Kontinuirano praćenje digitalnih higrometara u spavaćim sobama, wellness zonama, vinotekama i strojarnicama</li>
+                                <li>Programiranje odvlaživača sa stalnim odvodom, rekuperatora (ERV/HRV) i sustava klimatizacije na 45–55 % RH</li>
+                                <li>Kontrola hladnih mostova i točke rosišta iza ugradbenih ormara i na sjevernim zidovima</li>
+                                <li>Planirano provjetravanje za suhih zimskih dana te zamjena HEPA i ugljenih filtera</li>
+                            </ul>
+                        </article>
+
+                        <article class="scope-card">
+                            <div class="scope-num">04</div>
+                            <h3>Priprema za nevrijeme i ispiranje posolice</h3>
+                            <p>Brza priprema objekta prije najavljene olujne bure ili juga te temeljito pranje posolice nakon smirivanja vremena.</p>
+                            <ul class="scope-list">
+                                <li>Osiguranje vanjskog namještaja, suncobrana, tendi i pokrova bazena/jacuzzija prije oluje</li>
+                                <li>Pranje staklenih stijena, ograda i terasa od slanog taloga nakon bure ili juga</li>
+                                <li>Pregled obalnih zidova, vanjske rasvjete i dvorišnih konstrukcija</li>
+                                <li>Fotografska potvrda stanja poslana izravno vlasniku nakon svake nevere</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Preventive Schedule Table -->
+            <section id="coastal-schedule" class="service-section service-section-alt">
+                <div class="holder">
+                    <div class="section-header">
+                        <div class="service-eyebrow">Preventivni raspored</div>
+                        <h2>Matrica obalne zaštite i kontrole vlage</h2>
+                    </div>
+
+                    <div tabindex="0" role="region" aria-labelledby="coastal-schedule-caption" class="table-wrapper">
+                        <table class="schedule-table"
+                            style="--label-2: 'Obuhvaćeni sustavi'; --label-3: 'Tehnički cilj'; --label-4: 'Izvješće vlasniku';">
+                            <caption id="coastal-schedule-caption">Raspored zaštite od korozije i održavanja mikroklime</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Učestalost</th>
+                                    <th scope="col">Obuhvaćeni sustavi</th>
+                                    <th scope="col">Tehnički cilj</th>
+                                    <th scope="col">Izvješće vlasniku</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Dvotjedno (izvan sezone)</th>
+                                    <td>Očitanje unutarnje vlage i rosišta, odvodi odvlaživača, provjera ormara i provjetravanje suterena</td>
+                                    <td>45–55 % RH u interijeru; bez kondenzacije i neugodnih mirisa</td>
+                                    <td>Zapisnik vlažnosti i temperature po prostorijama</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Mjesečno i nakon bure/juga</th>
+                                    <td>Ispiranje slatkom vodom ograda uz more, okvira stijena, vanjskih tuševa i kućišta dizalica topline</td>
+                                    <td>Uklonjene naslage morske soli nakon posolice</td>
+                                    <td>Potvrda vanjskog stanja s fotografijama</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Kvartalno</th>
+                                    <td>Pasivizacija i zaštita SS316 inoxa, pranje lamela kondenzatora, dielektrična zaštita vanjskih spojeva</td>
+                                    <td>Inox bez smeđih mrlja; suhi električni kontakti bez oksidacije</td>
+                                    <td>Kvartalni izvještaj o antikorozivnoj zaštiti</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Godišnje</th>
+                                    <td>Revizija vijčane robe i nosača, procjena premaza izmjenjivača, termografska provjera hladnih mostova</td>
+                                    <td>Usklađenost s C5-M morskom zonom; nulti rizik skrivene plijesni</td>
+                                    <td>Godišnji plan očuvanja obalne imovine</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ Accordion -->
+            <section class="service-section" aria-labelledby="coastal-faq-heading">
+                <div class="holder">
+                    <div class="section-header">
+                        <div class="service-eyebrow">Česta pitanja</div>
+                        <h2 id="coastal-faq-heading">Tehnička pitanja i odgovori</h2>
+                    </div>
+
+                    <div class="service-accordion">
+                        <details open>
+                            <summary>Zašto se i na "nehrđajućem čeliku" (inoxu) uz more pojavljuju smeđe mrlje hrđe?</summary>
+                            <div class="accordion-body">
+                                <p>Čak i pomorski AISI 316 inox razvija površinsku smeđu oksidaciju ("tea-staining") kada se koncentrirani kristali morske soli zadrže u mikroskopskim porama i spriječe obnovu zaštitnog krom-oksidnog sloja. Redovito ispiranje slatkom vodom i periodična kemijska pasivizacija vraćaju zaštitni sloj i zrcalni sjaj.</p>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>Je li dovoljno ostaviti klima-uređaj na "hlađenju" za sprječavanje vlage zimi?</summary>
+                            <div class="accordion-body">
+                                <p>Nije. Tijekom blagih jadranskih zima (10 °C – 16 °C) klasično hlađenje gotovo se uopće ne pali, pa relativna vlažnost prelazi 70 %—što uzrokuje plijesan na koži, drvu i tekstilu. Učinkovita zaštita zahtijeva namjenske odvlaživače spojene na stalni odvod ili pravilno programirane cikluse grijanja/sušenja uz praćenje higrometrima.</p>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>Koliko daleko od obale posolica oštećuje klima-uređaje i bazensku opremu?</summary>
+                            <div class="accordion-body">
+                                <p>Za jake bure i juga morski aerosol putuje više od 1–2 kilometra u unutrašnjost i visoko uz dubrovačke padine. Svaki objekt s pogledom na more izložen je ubrzanoj koroziji aluminijskih lamela i elektro-kontakata ako se redovito ne ispire i štiti.</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Related Services -->
+            <section class="service-section service-section-alt">
+                <div class="holder">
+                    <div class="section-header">
+                        <div class="service-eyebrow">Povezane usluge</div>
+                        <h2>Istražite ostale tehničke usluge</h2>
+                    </div>
+                    <div class="related-grid">
+                        <div class="service-card">
+                            <h3 class="service-title">Zaštita pročelja i krova</h3>
+                            <p class="service-subtitle">Hidroizolacija krovova i terasa, oborinska odvodnja i paropropusna njega kamena.</p>
+                            <a href="zastita-procelja-i-krova.html" class="service-card-link">Detaljnije <span class="service-card-arrow" aria-hidden="true">→</span></a>
+                        </div>
+                        <div class="service-card">
+                            <h3 class="service-title">Sustavi bazena i jacuzzija</h3>
+                            <p class="service-subtitle">Fotometrijska kemija vode, servis strojarnice, čišćenje jacuzzija i zimsko zatvaranje.</p>
+                            <a href="sustavi-bazena-i-jacuzzija.html" class="service-card-link">Detaljnije <span class="service-card-arrow" aria-hidden="true">→</span></a>
+                        </div>
+                        <div class="service-card">
+                            <h3 class="service-title">Sigurnost i spremnost</h3>
+                            <p class="service-subtitle">Provjere vatrodojave, testiranje zatvaranja vode i brzi izlazak na teren.</p>
+                            <a href="sigurnost-i-spremnost.html" class="service-card-link">Detaljnije <span class="service-card-arrow" aria-hidden="true">→</span></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Consultation Inquiry -->
+            <section id="contact" class="join">
+                <div class="holder reveal">
+                    <h2>
+                        <div class="text-wrap">
+                            <div class="text-inner">Zaštitite svoju nekretninu uz more</div>
+                        </div>
+                    </h2>
+                    <div class="join-form">
+                        <div class="key-wrap">
+                            <div class="key"></div>
+                        </div>
+                        <form id="inquiryForm" action="https://formspree.io/f/xvzbbzez" method="POST">
+                            <input type="text" name="_gotcha" style="display:none" tabindex="-1" aria-hidden="true"
+                                autocomplete="off">
+                            <input type="hidden" name="_subject"
+                                value="Upit za obalnu zastitu - Villa Care Collective (HR)">
+                            <div class="input-box">
+                                <span class="input-item">
+                                    <label for="field-name" class="visually-hidden">Ime i prezime (obavezno)</label>
+                                    <input id="field-name" type="text" name="name" placeholder="ime i prezime"
+                                        autocomplete="name" data-error="name-error" required>
+                                    <span id="name-error" class="field-error">Molimo unesite ime i prezime.</span>
+                                </span>
+                                <span class="input-item">
+                                    <label for="field-email" class="visually-hidden">Email adresa (obavezno)</label>
+                                    <input id="field-email" type="email" name="email" placeholder="email"
+                                        autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false"
+                                        data-error="email-error" required>
+                                    <span id="email-error" class="field-error">Molimo unesite ispravnu email adresu.</span>
+                                </span>
+                                <span class="input-item">
+                                    <label for="field-location" class="visually-hidden">Lokacija vile</label>
+                                    <input id="field-location" type="text" name="location" placeholder="lokacija vile">
+                                </span>
+                                <span class="input-item">
+                                    <label for="field-phone" class="visually-hidden">Broj telefona</label>
+                                    <input id="field-phone" type="tel" name="phone" placeholder="broj telefona"
+                                        autocomplete="tel">
+                                </span>
+                                <span class="input-item select-item">
+                                    <label for="field-pool" class="visually-hidden">Izloženost moru</label>
+                                    <select id="field-pool" name="coastal_exposure">
+                                        <option value="" disabled selected>izloženost moru?</option>
+                                        <option value="Prvi red uz more">Prvi red uz more (&lt;100 m)</option>
+                                        <option value="Povišena obalna pozicija">Povišena obalna pozicija</option>
+                                        <option value="Otok ili poluotok">Otok ili poluotok</option>
+                                    </select>
+                                </span>
+                                <span class="input-item">
+                                    <label for="field-message" class="visually-hidden">Poruka</label>
+                                    <input id="field-message" type="text" name="message" placeholder="poruka">
+                                </span>
+                            </div>
+                            <div class="form-button">
+                                <button class="button" type="submit">Zatražite tehničko savjetovanje</button>
+                                <div id="form-status" class="visually-hidden" aria-live="polite"></div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="holder">
+                <div class="footer-columns">
+                    <div>
+                        <div class="footer-brand-title">Villa Care Collective</div>
+                        <p class="footer-brand-desc">Inženjersko tehničko održavanje obalnih vila i komercijalnih objekata na području Dubrovnika i šire jadranske regije.</p>
+                        <a href="mailto:info@villacarecollective.com" class="footer-email">info@villacarecollective.com</a>
+                    </div>
+                    <nav aria-label="Usluge za vile">
+                        <div class="footer-col-heading">Usluge za vile</div>
+                        <ul class="footer-links" role="list">
+                            <li><a href="sustavi-bazena-i-jacuzzija.html">Sustavi bazena i jacuzzija</a></li>
+                            <li><a href="kljucni-mep-sustavi.html">Ključni MEP sustavi</a></li>
+                            <li><a href="zastita-procelja-i-krova.html">Zaštita pročelja i krova</a></li>
+                            <li><a href="obalna-zastita.html" aria-current="page">Obalna zaštita</a></li>
+                            <li><a href="sigurnost-i-spremnost.html">Sigurnost i spremnost</a></li>
+                            <li><a href="tehnicko-upravljanje.html">Tehničko upravljanje</a></li>
+                        </ul>
+                    </nav>
+                    <nav aria-label="Poslovni objekti i brošure">
+                        <div class="footer-col-heading">Poslovni i brošure</div>
+                        <ul class="footer-links" role="list">
+                            <li><a href="komercijalni-objekti.html">Komercijalni objekti</a></li>
+                            <li><a href="../Brochure/index-hr.html">Brošura usluga</a></li>
+                            <li><a href="../Brochure/slides-hr.html">Prezentacija metodologije</a></li>
+                        </ul>
+                    </nav>
+                    <nav aria-label="Navigacija tvrtke">
+                        <div class="footer-col-heading">Tvrtka</div>
+                        <ul class="footer-links" role="list">
+                            <li><a href="../index-hr.html">Početna</a></li>
+                            <li><a href="../index-hr.html#philosophy">Filozofija</a></li>
+                            <li><a href="../index-hr.html#services">Sve usluge</a></li>
+                            <li><a href="#contact">Kontakt</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="footer-bottom">
+                    <div class="footer-copy">
+                        <div class="copyright">Copyright © 2026 Villa Care Collective. Sva prava pridržana.</div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="../script.js" defer></script>
+</body>
+
+</html>

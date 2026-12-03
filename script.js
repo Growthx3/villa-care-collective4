@@ -5,47 +5,48 @@
 
 document.addEventListener('DOMContentLoaded', function () {
 
+    // MANDATORY feature detection for Popover API polyfill (MWG navbar)
+    if (!Object.hasOwn(HTMLElement.prototype, 'popover')) {
+        import('https://unpkg.com/@oddbird/popover-polyfill@0.6.1/dist/popover.min.js').catch(() => {});
+    }
+
     // ========================================
-    // Language & Geolocation Logic
+    // Language & Geolocation Logic (Page-Aware)
     // ========================================
     (function initLanguage() {
-        // Show body content (specifically for index-hr.html which starts hidden)
         document.body.style.visibility = 'visible';
         document.body.style.opacity = '1';
 
         const savedLang = sessionStorage.getItem('vcc_lang');
         const path = window.location.pathname;
-        const isCroatianPage = path.includes('index-hr.html');
+        const isCroatianPage = document.documentElement.lang === 'hr';
+        const isRootHomepage =
+            path === '/' ||
+            path.endsWith('/index.html') ||
+            path.endsWith('/index-hr.html') ||
+            (!path.includes('/services/') && !path.includes('/usluge/'));
 
-        // 1. Handle Manual Preference
-        if (savedLang) {
-            if (savedLang === 'hr' && !isCroatianPage) {
-                window.location.href = 'index-hr.html';
-                return;
-            } else if (savedLang === 'en' && isCroatianPage) {
-                window.location.href = 'index.html';
-                return;
+        // Only auto-redirect on root landing pages so direct SEO links to subpages stay crawlable & direct
+        if (isRootHomepage) {
+            if (savedLang) {
+                if (savedLang === 'hr' && !isCroatianPage) {
+                    window.location.replace('index-hr.html');
+                    return;
+                } else if (savedLang === 'en' && isCroatianPage) {
+                    window.location.replace('index.html');
+                    return;
+                }
+            } else if (!isCroatianPage) {
+                fetch('https://ipapi.co/json/')
+                    .then(response => response.json())
+                    .then(data => {
+                        const targetCountries = ['HR', 'BA', 'RS', 'ME'];
+                        if (targetCountries.includes(data.country_code)) {
+                            window.location.replace('index-hr.html');
+                        }
+                    })
+                    .catch(() => {});
             }
-        }
-
-        // 2. Handle Geolocation (only if no preference set and on English page)
-        if (!savedLang && !isCroatianPage) {
-            // Check IP location
-            fetch('https://ipapi.co/json/')
-                .then(response => response.json())
-                .then(data => {
-                    const country = data.country_code; // e.g. "HR"
-                    const targetCountries = ['HR', 'BA', 'RS', 'ME']; // Croatia, Bosnia, Serbia, Montenegro
-
-                    if (targetCountries.includes(country)) {
-                        // Redirect to Croatian version
-                        window.location.href = 'index-hr.html';
-                    }
-                })
-                .catch(err => {
-                    console.log('Geo-IP check failed:', err);
-                    // Fail silently, stay on English
-                });
         }
     })();
 
@@ -53,13 +54,11 @@ document.addEventListener('DOMContentLoaded', function () {
     const langLinks = document.querySelectorAll('.lang-switch a');
     langLinks.forEach(link => {
         link.addEventListener('click', function (e) {
-            // If link is # (current), do nothing
             if (this.getAttribute('href') === '#') {
                 e.preventDefault();
                 return;
             }
-
-            const lang = this.innerText.trim().toLowerCase(); // 'en' or 'hr'
+            const lang = this.textContent.trim().toLowerCase();
             sessionStorage.setItem('vcc_lang', lang);
         });
     });
@@ -204,23 +203,128 @@ document.addEventListener('DOMContentLoaded', function () {
     // Header Scroll Effect
     // ========================================
     const header = document.querySelector('.header');
-    let lastScroll = 0;
+    const isSubpageHeader = header && header.classList.contains('subpage-header');
 
-    window.addEventListener('scroll', () => {
-        const currentScroll = window.pageYOffset;
+    if (header && !isSubpageHeader) {
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            if (currentScroll > 100) {
+                header.style.background = 'rgba(19, 38, 32, 0.95)';
+                header.style.backdropFilter = 'blur(10px)';
+                header.style.webkitBackdropFilter = 'blur(10px)';
+            } else {
+                header.style.background = 'transparent';
+                header.style.backdropFilter = 'none';
+                header.style.webkitBackdropFilter = 'none';
+            }
+        }, { passive: true });
+    }
 
-        if (currentScroll > 100) {
-            header.style.background = 'rgba(19, 38, 32, 0.95)';
-            header.style.backdropFilter = 'blur(10px)';
-            header.style.webkitBackdropFilter = 'blur(10px)';
+    // ========================================
+    // Services Dropdown Submenu (Popover on wide, inline disclosure on narrow)
+    // ========================================
+    const navDropdown = document.querySelector('.nav-dropdown');
+    const dropdownTrigger = document.querySelector('.nav-dropdown-trigger');
+    const navSubmenu = document.getElementById('services-submenu');
+    const wideNavQuery = window.matchMedia('(min-width: 769px)');
+    let hoverPreviewing = false;
+
+    const syncSubmenuLayout = () => {
+        if (!dropdownTrigger || !navSubmenu) return;
+        const wide = wideNavQuery.matches;
+        if (wide) {
+            navSubmenu.setAttribute('popover', 'auto');
+            navSubmenu.hidden = false;
         } else {
-            header.style.background = 'transparent';
-            header.style.backdropFilter = 'none';
-            header.style.webkitBackdropFilter = 'none';
+            navSubmenu.removeAttribute('popover');
+            navSubmenu.hidden = true;
         }
+        dropdownTrigger.setAttribute('aria-expanded', 'false');
+        hoverPreviewing = false;
+    };
 
-        lastScroll = currentScroll;
-    });
+    if (navDropdown && dropdownTrigger && navSubmenu) {
+        syncSubmenuLayout();
+        wideNavQuery.addEventListener('change', syncSubmenuLayout);
+
+        // Sync aria-expanded & fallback placement when wide popover toggles
+        navSubmenu.addEventListener('toggle', (e) => {
+            if (!wideNavQuery.matches) return;
+            const isOpen = e.newState === 'open';
+            dropdownTrigger.setAttribute('aria-expanded', String(isOpen));
+            if (!isOpen) hoverPreviewing = false;
+
+            if (isOpen && !CSS.supports('position-area', 'block-end')) {
+                const triggerRect = dropdownTrigger.getBoundingClientRect();
+                const menuRect = navSubmenu.getBoundingClientRect();
+                let top = triggerRect.bottom + 12;
+                if (top + menuRect.height > window.innerHeight) {
+                    top = Math.max(8, triggerRect.top - menuRect.height - 12);
+                }
+                const left = Math.min(
+                    Math.max(8, triggerRect.left),
+                    Math.max(8, window.innerWidth - menuRect.width - 12)
+                );
+                navSubmenu.style.top = `${top}px`;
+                navSubmenu.style.left = `${left}px`;
+            }
+        });
+
+        // Click handling: narrow inline toggle, or pin open if hover-previewing on wide
+        dropdownTrigger.addEventListener('click', (e) => {
+            if (!wideNavQuery.matches) {
+                e.preventDefault();
+                navSubmenu.hidden = !navSubmenu.hidden;
+                dropdownTrigger.setAttribute('aria-expanded', String(!navSubmenu.hidden));
+                return;
+            }
+            if (hoverPreviewing) {
+                hoverPreviewing = false;
+                e.preventDefault();
+            }
+        });
+
+        // Hover preview on pointer devices in wide layout
+        navDropdown.addEventListener('pointerenter', (e) => {
+            if (!wideNavQuery.matches || e.pointerType === 'touch' || !window.matchMedia('(hover: hover)').matches) return;
+            if (typeof navSubmenu.showPopover === 'function' && !navSubmenu.matches(':popover-open')) {
+                try {
+                    navSubmenu.showPopover({ source: dropdownTrigger });
+                    hoverPreviewing = true;
+                } catch {
+                    try {
+                        navSubmenu.showPopover();
+                        hoverPreviewing = true;
+                    } catch {}
+                }
+            }
+        });
+
+        navDropdown.addEventListener('pointerleave', (e) => {
+            if (!wideNavQuery.matches || e.pointerType === 'touch') return;
+            if (hoverPreviewing && typeof navSubmenu.hidePopover === 'function' && navSubmenu.matches(':popover-open')) {
+                hoverPreviewing = false;
+                try { navSubmenu.hidePopover(); } catch {}
+            }
+        });
+
+        // Close wide popover when keyboard focus tabs outside the dropdown item
+        navDropdown.addEventListener('focusout', (e) => {
+            if (!wideNavQuery.matches || !e.relatedTarget || navDropdown.contains(e.relatedTarget)) return;
+            if (typeof navSubmenu.hidePopover === 'function' && navSubmenu.matches(':popover-open')) {
+                try { navSubmenu.hidePopover(); } catch {}
+            }
+        });
+
+        // Close submenu when a submenu link is clicked
+        navSubmenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (wideNavQuery.matches && typeof navSubmenu.hidePopover === 'function' && navSubmenu.matches(':popover-open')) {
+                    try { navSubmenu.hidePopover(); } catch {}
+                }
+            });
+        });
+    }
 
     // ========================================
     // Smooth Scroll for Anchor Links & Mobile Nav

@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="text-scale" content="scale">
+    <meta name="description"
+        content="Sigurnost, vatrodojava i hitna spremnost vila u Dubrovniku: provjere vatrogasnih aparata i detektora, testiranje ventila zatvaranja vode i pametnih senzora poplave te brze hitne intervencije.">
+    <title>Sigurnost, vatrodojava i hitna spremnost | Villa Care Collective Dubrovnik</title>
+
+    <!-- SEO & Hreflang -->
+    <link rel="canonical" href="https://villacarecollective.com/usluge/sigurnost-i-spremnost.html">
+    <link rel="alternate" hreflang="en" href="https://villacarecollective.com/services/safety-and-readiness.html">
+    <link rel="alternate" hreflang="hr" href="https://villacarecollective.com/usluge/sigurnost-i-spremnost.html">
+    <link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/services/safety-and-readiness.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sigurnost, vatrodojava i hitna spremnost | Villa Care Collective">
+    <meta property="og:description"
+        content="Provjere protupožarne opreme, testiranje glavnih ventila vode, pričuvnog napajanja i dokumentirani hitni izlasci u Dubrovniku.">
+    <meta property="og:url" content="https://villacarecollective.com/usluge/sigurnost-i-spremnost.html">
+    <meta property="og:image" content="https://villacarecollective.com/images/safety_readiness.png">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "name": "Sigurnost, protupožarna provjera i hitna spremnost",
+          "serviceType": "Kontrola sigurnosnih sustava i hitna stabilizacija objekta",
+          "provider": {
+            "@type": "HomeAndConstructionBusiness",
+            "name": "Villa Care Collective",
+            "url": "https://villacarecollective.com/index-hr.html",
+            "email": "info@villacarecollective.com",
+            "areaServed": {
+              "@type": "AdministrativeArea",
+              "name": "Dubrovačko-neretvanska županija, Hrvatska"
+            }
+          },
+          "description": "Provjere detektora dima i vatrogasnih aparata, testiranje zatvaranja vode i senzora poplave, kontrola UPS napajanja i hitne intervencije.",
+          "url": "https://villacarecollective.com/usluge/sigurnost-i-spremnost.html"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Početna", "item": "https://villacarecollective.com/index-hr.html" },
+            { "@type": "ListItem", "position": 2, "name": "Usluge", "item": "https://villacarecollective.com/index-hr.html#services" },
+            { "@type": "ListItem", "position": 3, "name": "Sigurnost i spremnost", "item": "https://villacarecollective.com/usluge/sigurnost-i-spremnost.html" }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap"
+        rel="stylesheet" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"
+        integrity="sha384-d+vyQ0dYcymoP8ndq2hW7FGC50nqGdXUEgoOUGxbbkAJwZqL7h+jKN0GGgn9hFDS"
+        crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"
+        integrity="sha384-poC0r6usQOX2Ayt/VGA+t81H6V3iN9L+Irz9iO8o+s0X20tLpzc9DOOtnKxhaQSE"
+        crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+    <div id="wrapper">
+        <!-- Header -->
+        <header class="header subpage-header">
+            <a href="#main-content" class="skip-link visually-hidden">Preskoči na glavni sadržaj</a>
+            <div class="holder">
+                <div class="header-block">
+                    <button type="button" class="mob-nav-icon" aria-label="Otvori navigacijski izbornik"
+                        aria-expanded="false" aria-controls="primary-nav">
+                        <span class="mob-nav-block"></span>
+                    </button>
+                    <div class="header-logo">
+                        <a href="../index-hr.html">Villa Care Collective</a>
+                    </div>
+                    <nav id="primary-nav" class="header-nav" aria-label="Glavna">
+                        <ul class="header-nav-list" role="list">
+                            <li><a href="../index-hr.html">Početna</a></li>
+                            <li><a href="../index-hr.html#philosophy">Filozofija</a></li>
+                        </ul>
+                        <ul class="header-nav-list" role="list">
+                            <li class="nav-dropdown">
+                                <button type="button" class="nav-dropdown-trigger" aria-expanded="false"
+                                    aria-controls="services-submenu" popovertarget="services-submenu"
+                                    aria-current="true">
+                                    <span>Usluge</span>
+                                    <span class="nav-dropdown-chevron" aria-hidden="true"></span>
+                                </button>
+                                <ul id="services-submenu" class="nav-submenu" role="list">
+                                    <li class="submenu-label">Usluge za vile</li>
+                                    <li><a href="sustavi-bazena-i-jacuzzija.html">Sustavi bazena i jacuzzija</a></li>
+                                    <li><a href="kljucni-mep-sustavi.html">Ključni MEP i HVAC sustavi</a></li>
+                                    <li><a href="zastita-procelja-i-krova.html">Zaštita pročelja i krova</a></li>
+                                    <li><a href="obalna-zastita.html">Obalna zaštita</a></li>
+                                    <li><a href="sigurnost-i-spremnost.html" aria-current="page">Sigurnost i spremnost</a></li>
+                                    <li><a href="tehnicko-upravljanje.html">Tehničko upravljanje</a></li>
+                                    <li class="submenu-divider" role="separator"></li>
+                                    <li class="submenu-label">Poslovni sektor</li>
+                                    <li><a href="komercijalni-objekti.html">Komercijalni objekti</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#contact">Kontakt</a></li>
+                        </ul>
+                    </nav>
+                    <div class="lang-switch">
+                        <a href="../services/safety-and-readiness.html">EN</a>
+                        <span class="sep">|</span>
+                        <a href="#" class="active" aria-current="true">HR</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main id="main-content" tabindex="-1">
+            <div class="holder">
+                <nav class="breadcrumb" aria-label="Putanja">
+                    <ol>
+                        <li><a href="../index-hr.html">Početna</a></li>
+                        <li><a href="../index-hr.html#services">Usluge</a></li>
+                        <li><span aria-current="page">Sigurnost i spremnost</span></li>
+                    </ol>
+                </nav>
+            </div>
+
+            <!-- Hero -->
+            <section class="service-hero">
+                <div class="holder">
+                    <div class="service-hero-grid">
+                        <div>
+                            <div class="service-eyebrow">Stup usluge 05</div>
+                            <h1>Sigurnost, vatrodojava i hitna spremnost</h1>
+                            <p class="service-lead">
+                                Kada se alarm oglasi u 2:00 ujutro—zbog puknuća cijevi, nestanka struje, olujnog
+                                nevremena ili dimnog senzora—udaljeni vlasnici ovise o ispravnim ventilima za hitno
+                                zatvaranje i pouzdanom lokalnom timu koji odmah stabilizira objekt.
+                            </p>
+                            <div class="service-hero-actions">
+                                <a href="#contact" class="button">Zatražite sigurnosni pregled</a>
+                                <a href="#safety-schedule" class="button-secondary">Matrica spremnosti</a>
+                            </div>
+                        </div>
+                        <div class="service-hero-media">
+                            <img src="../images/safety_readiness.png"
+                                alt="Protupožarna sigurnost, pametni ventili vode i hitna spremnost u luksuznoj vili"
+                                fetchpriority="high" width="640" height="640">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Technical Benchmarks -->
+            <section class="metrics-strip" aria-label="Sigurnosni standardi">
+                <div class="holder">
+                    <div class="metrics-grid">
+                        <div class="metric-item">
+                            <div class="metric-value">100 % Ispitano</div>
+                            <div class="metric-label">Glavni i zonski zaporni ventili vode</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">HRN / EN 3</div>
+                            <div class="metric-label">Usklađenost vatrogasne opreme</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">UPS i agregat</div>
+                            <div class="metric-label">Pričuvno napajanje i nužna rasvjeta</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">Brzi odziv</div>
+                            <div class="metric-label">Hitna stabilizacija i foto-zapisnik</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Detailed Scope -->
+            <section class="service-section">
+                <div class="holder">
+                    <div class="section-header">
+                        <div class="service-eyebrow">Izolacija rizika</div>
+                        <h2>Inženjerska pripremljenost prije nastanka štete</h2>
+                        <p>
+                            Spremnost objekta temelji se na provjerenoj sigurnosnoj opremi, automatiziranoj detekciji
+                            poplave i dima, označenim instalacijama te dokumentiranim hitnim intervencijama.
+                        </p>
+                    </div>
+
+                    <div class="scope-grid">
+                        <article class="scope-card">
+                            <div class="scope-num">01</div>
+                            <h3>Protupožarna zaštita i detektori</h3>
+                            <p>Održavanje privatnih i turistički kategoriziranih vila u skladu s hrvatskim propisima i uvjetima osiguravatelja.</p>
+                            <ul class="scope-list">
+                                <li>Funkcionalno testiranje detektora dima, topline i ugljičnog monoksida (CO) te zamjena baterija</li>
+                                <li>Kontrola manometara, plombi i valjanosti godišnjih servisa vatrogasnih aparata i vatrogasnih deka</li>
+                                <li>Test autonomije protupanične rasvjete i pregled protupožarnog pojasa vegetacije oko objekta</li>
+                                <li>Koordinacija ovlaštenih servisa za zakonsko godišnje ispitivanje aparata</li>
+                            </ul>
+                        </article>
+
+                        <article class="scope-card">
+                            <div class="scope-num">02</div>
+                            <h3>Zatvaranje vode i zaštita od poplave</h3>
+                            <p>Nekontrolirano curenje vode uzrokuje najveće materijalne štete u sezonskim luksuznim objektima.</p>
+                            <ul class="scope-list">
+                                <li>Redovito fizičko zatvaranje i provjera brtvljenja glavnog vodomjernog ventila, strojarnice i kupaonica</li>
+                                <li>Simulacijsko testiranje bežičnih senzora poplave i elektromotornih ventila za automatsko zatvaranje vode</li>
+                                <li>Protokol zatvaranja vode u režimu mirovanja nakon odlaska vlasnika ili gostiju</li>
+                                <li>Ispitivanje alarma visoke razine vode i dvostrukih crpki u podrumskim etažama</li>
+                            </ul>
+                        </article>
+
+                        <article class="scope-card">
+                            <div class="scope-num">03</div>
+                            <h3>Pričuvno napajanje i kontrola pristupa</h3>
+                            <p>Neprekinut rad videonadzora, interneta i pristupa objektu tijekom nestanka električne energije.</p>
+                            <ul class="scope-list">
+                                <li>Testiranje kapaciteta UPS baterija za usmjerivače, alarmne centrale, NVR snimače i pametnu kuću</li>
+                                <li>Kontrola goriva, akumulatora i automatskog uklopa (ATS) pričuvnih agregata</li>
+                                <li>Provjera ključeva za ručno deblokiranje dvorišnih kapija, garažnih vrata i pametnih brava</li>
+                                <li>Ispitivanje detektora plina i elektromagnetskih plinskih ventila</li>
+                            </ul>
+                        </article>
+
+                        <article class="scope-card">
+                            <div class="scope-num">04</div>
+                            <h3>Hitni izlasci i stabilizacija objekta</h3>
+                            <p>Trenutačna lokalna prisutnost radi zaustavljanja štete, osiguranja objekta i dokumentiranja stanja.</p>
+                            <ul class="scope-list">
+                                <li>Brz dolazak na objekt nakon dojave alarma, nevremena, isklopa struje ili prijave gostiju</li>
+                                <li>Trenutačna izolacija vode, plina ili neispravnog strujnog kruga radi sprječavanja daljnje štete</li>
+                                <li>Izrada foto i video zapisnika s vremenskom oznakom za vlasnika i osiguravajuće društvo</li>
+                                <li>Organizacija i stručni nadzor sanacijskih radova do potpune ispravnosti</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Preventive Schedule Table -->
+            <section id="safety-schedule" class="service-section service-section-alt">
+                <div class="holder">
+                    <div class="section-header">
+                        <div class="service-eyebrow">Preventivni raspored</div>
+                        <h2>Matrica ispitivanja sigurnosti i spremnosti</h2>
+                    </div>
+
+                    <div tabindex="0" role="region" aria-labelledby="safety-schedule-caption" class="table-wrapper">
+                        <table class="schedule-table"
+                            style="--label-2: 'Obuhvaćeni sustavi'; --label-3: 'Tehnički cilj'; --label-4: 'Izvješće vlasniku';">
+                            <caption id="safety-schedule-caption">Plan kontrole sigurnosnih sustava i hitnih zatvaranja</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Učestalost</th>
+                                    <th scope="col">Obuhvaćeni sustavi</th>
+                                    <th scope="col">Tehnički cilj</th>
+                                    <th scope="col">Izvješće vlasniku</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Mjesečno</th>
+                                    <td>Manometri vatrogasnih aparata, status UPS napajanja alarma/mreže, plovci crpki, provjera zatvorene vode</td>
+                                    <td>100 % ispravan tlak aparata; aktivna daljinska telemetrija; suhe strojarnice</td>
+                                    <td>Mjesečni zapisnik sigurnosti i zaštite</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Kvartalno</th>
+                                    <td>Razgibavanje glavnih i zonskih ventila vode, mokri test senzora poplave, test detektora dima/CO, ručna deblokada kapije</td>
+                                    <td>Trenutačno brtvljenje ventila; potvrđen prijenos alarma</td>
+                                    <td>Kvartalni protokol testiranja ventila i senzora</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Polugodišnje</th>
+                                    <td>Test autonomije nužne rasvjete, probni rad agregata pod teretom, čišćenje borovih iglica s krovova prije ljeta</td>
+                                    <td>≥90 min nužne rasvjete; pouzdan prijelaz na agregat</td>
+                                    <td>Potvrda predsezonske i zimske spremnosti</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Godišnje</th>
+                                    <td>Ovlašteno servisiranje vatrogasnih aparata, provjera obvezne opreme za turistički najam (prva pomoć, plan evakuacije)</td>
+                                    <td>Potpuna zakonska i osiguravateljska usklađenost u RH</td>
+                                    <td>Godišnji atesti i ažurirana sigurnosna mapa</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ Accordion -->
+            <section class="service-section" aria-labelledby="safety-faq-heading">
+                <div class="holder">
+                    <div class="section-header">
+                        <div class="service-eyebrow">Česta pitanja</div>
+                        <h2 id="safety-faq-heading">Tehnička pitanja i odgovori</h2>
+                    </div>
+
+                    <div class="service-accordion">
+                        <details open>
+                            <summary>Što se događa ako se glavni ventil vode nije okrenuo dvije ili tri godine?</summary>
+                            <div class="accordion-body">
+                                <p>Naslage kamenca na kugli i vretenu ventila često uzrokuju da nepokretani ventil zapekne u otvorenom položaju—ili pukne pri pokušaju zatvaranja upravo u trenutku puknuća cijevi. Kvartalno razgibavanje jamči lako i potpuno zatvaranje u nekoliko sekundi.</p>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>Možete li ugraditi pametni ventil koji sam zatvara vodu u slučaju curenja?</summary>
+                            <div class="accordion-body">
+                                <p>Da. Specifikacija i koordinacija ugradnje ultrazvučnih protokomjera i bežičnih senzora poplave ispod kuhinja, praonica i u strojarnicama standardni je dio naše nadogradnje sigurnosti—sustav automatski zatvara glavni dovod i šalje alarm našem timu.</p>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>Koju sigurnosnu opremu moraju imati luksuzne vile za najam u Hrvatskoj?</summary>
+                            <div class="accordion-body">
+                                <p>Kategorizirani objekti moraju imati redovno atestirane vatrogasne aparate s važećom naljepnicom ovlaštenog servisa, istaknute brojeve hitnih službi, propisanu kutiju prve pomoći, ispravnu FID zaštitu te sigurne ograde terasa i bazena. Sve rokove pratimo u vašem registru.</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Related Services -->
+            <section class="service-section service-section-alt">
+                <div class="holder">
+                    <div class="section-header">
+                        <div class="service-eyebrow">Povezane usluge</div>
+                        <h2>Istražite ostale tehničke usluge</h2>
+                    </div>
+                    <div class="related-grid">
+                        <div class="service-card">
+                            <h3 class="service-title">Tehničko upravljanje</h3>
+                            <p class="service-subtitle">Planirano preventivno održavanje, foto zapisnici, trijaža prioriteta i nadzor izvođača.</p>
+                            <a href="tehnicko-upravljanje.html" class="service-card-link">Detaljnije <span class="service-card-arrow" aria-hidden="true">→</span></a>
+                        </div>
+                        <div class="service-card">
+                            <h3 class="service-title">Ključni MEP sustavi</h3>
+                            <p class="service-subtitle">Servis klimatizacije, regulacija tlaka vode, bojleri i elektro-dijagnostika.</p>
+                            <a href="kljucni-mep-sustavi.html" class="service-card-link">Detaljnije <span class="service-card-arrow" aria-hidden="true">→</span></a>
+                        </div>
+                        <div class="service-card">
+                            <h3 class="service-title">Komercijalni objekti</h3>
+                            <p class="service-subtitle">Vatrodojavne centrale, hidrantska mreža, nužna rasvjeta i zakonsko održavanje zgrada.</p>
+                            <a href="komercijalni-objekti.html" class="service-card-link">Detaljnije <span class="service-card-arrow" aria-hidden="true">→</span></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Consultation Inquiry -->
+            <section id="contact" class="join">
+                <div class="holder reveal">
+                    <h2>
+                        <div class="text-wrap">
+                            <div class="text-inner">Osigurajte stalnu tehničku spremnost</div>
+                        </div>
+                    </h2>
+                    <div class="join-form">
+                        <div class="key-wrap">
+                            <div class="key"></div>
+                        </div>
+                        <form id="inquiryForm" action="https://formspree.io/f/xvzbbzez" method="POST">
+                            <input type="text" name="_gotcha" style="display:none" tabindex="-1" aria-hidden="true"
+                                autocomplete="off">
+                            <input type="hidden" name="_subject"
+                                value="Upit za sigurnost i spremnost - Villa Care Collective (HR)">
+                            <div class="input-box">
+                                <span class="input-item">
+                                    <label for="field-name" class="visually-hidden">Ime i prezime (obavezno)</label>
+                                    <input id="field-name" type="text" name="name" placeholder="ime i prezime"
+                                        autocomplete="name" data-error="name-error" required>
+                                    <span id="name-error" class="field-error">Molimo unesite ime i prezime.</span>
+                                </span>
+                                <span class="input-item">
+                                    <label for="field-email" class="visually-hidden">Email adresa (obavezno)</label>
+                                    <input id="field-email" type="email" name="email" placeholder="email"
+                                        autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false"
+                                        data-error="email-error" required>
+                                    <span id="email-error" class="field-error">Molimo unesite ispravnu email adresu.</span>
+                                </span>
+                                <span class="input-item">
+                                    <label for="field-location" class="visually-hidden">Lokacija vile</label>
+                                    <input id="field-location" type="text" name="location" placeholder="lokacija vile">
+                                </span>
+                                <span class="input-item">
+                                    <label for="field-phone" class="visually-hidden">Broj telefona</label>
+                                    <input id="field-phone" type="tel" name="phone" placeholder="broj telefona"
+                                        autocomplete="tel">
+                                </span>
+                                <span class="input-item select-item">
+                                    <label for="field-pool" class="visually-hidden">Namjena objekta</label>
+                                    <select id="field-pool" name="property_usage">
+                                        <option value="" disabled selected>namjena objekta?</option>
+                                        <option value="Privatna sezonska rezidencija">Privatna sezonska rezidencija</option>
+                                        <option value="Luksuzna vila za najam">Luksuzna vila za najam</option>
+                                        <option value="Cjelogodišnje stanovanje">Cjelogodišnje stanovanje</option>
+                                    </select>
+                                </span>
+                                <span class="input-item">
+                                    <label for="field-message" class="visually-hidden">Poruka</label>
+                                    <input id="field-message" type="text" name="message" placeholder="poruka">
+                                </span>
+                            </div>
+                            <div class="form-button">
+                                <button class="button" type="submit">Zatražite tehničko savjetovanje</button>
+                                <div id="form-status" class="visually-hidden" aria-live="polite"></div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="holder">
+                <div class="footer-columns">
+                    <div>
+                        <div class="footer-brand-title">Villa Care Collective</div>
+                        <p class="footer-brand-desc">Inženjersko tehničko održavanje obalnih vila i komercijalnih objekata na području Dubrovnika i šire jadranske regije.</p>
+                        <a href="mailto:info@villacarecollective.com" class="footer-email">info@villacarecollective.com</a>
+                    </div>
+                    <nav aria-label="Usluge za vile">
+                        <div class="footer-col-heading">Usluge za vile</div>
+                        <ul class="footer-links" role="list">
+                            <li><a href="sustavi-bazena-i-jacuzzija.html">Sustavi bazena i jacuzzija</a></li>
+                            <li><a href="kljucni-mep-sustavi.html">Ključni MEP sustavi</a></li>
+                            <li><a href="zastita-procelja-i-krova.html">Zaštita pročelja i krova</a></li>
+                            <li><a href="obalna-zastita.html">Obalna zaštita</a></li>
+                            <li><a href="sigurnost-i-spremnost.html" aria-current="page">Sigurnost i spremnost</a></li>
+                            <li><a href="tehnicko-upravljanje.html">Tehničko upravljanje</a></li>
+                        </ul>
+                    </nav>
+                    <nav aria-label="Poslovni objekti i brošure">
+                        <div class="footer-col-heading">Poslovni i brošure</div>
+                        <ul class="footer-links" role="list">
+                            <li><a href="komercijalni-objekti.html">Komercijalni objekti</a></li>
+                            <li><a href="../Brochure/index-hr.html">Brošura usluga</a></li>
+                            <li><a href="../Brochure/slides-hr.html">Prezentacija metodologije</a></li>
+                        </ul>
+                    </nav>
+                    <nav aria-label="Navigacija tvrtke">
+                        <div class="footer-col-heading">Tvrtka</div>
+                        <ul class="footer-links" role="list">
+                            <li><a href="../index-hr.html">Početna</a></li>
+                            <li><a href="../index-hr.html#philosophy">Filozofija</a></li>
+                            <li><a href="../index-hr.html#services">Sve usluge</a></li>
+                            <li><a href="#contact">Kontakt</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="footer-bottom">
+                    <div class="footer-copy">
+                        <div class="copyright">Copyright © 2026 Villa Care Collective. Sva prava pridržana.</div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="../script.js" defer></script>
+</body>
+
+</html>

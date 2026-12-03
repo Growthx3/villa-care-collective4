@@ -7,8 +7,8 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="text-scale" content="scale">
     <meta name="description"
-        content="Villa Care Collective - Premium tehničko održavanje vila i bazena za obalne domove u Dubrovniku i široj jadranskoj regiji.">
-    <title>Villa Care Collective | Tehničko održavanje vila</title>
+        content="Villa Care Collective - Inženjersko tehničko održavanje obalnih vila, bazena, jacuzzija i komercijalnih objekata u Dubrovniku i široj jadranskoj regiji.">
+    <title>Villa Care Collective | Tehničko održavanje vila, bazena, jacuzzija i poslovnih objekata</title>
 
     <!-- SEO & Social Meta -->
     <link rel="canonical" href="https://villacarecollective.com/index-hr.html">
@@ -16,11 +16,28 @@
     <link rel="alternate" hreflang="hr" href="https://villacarecollective.com/index-hr.html">
     <link rel="alternate" hreflang="x-default" href="https://villacarecollective.com/">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Villa Care Collective | Tehničko održavanje vila">
+    <meta property="og:title" content="Villa Care Collective | Tehničko održavanje vila i poslovnih objekata">
     <meta property="og:description"
-        content="Premium tehničko održavanje vila i bazena za obalne domove u Dubrovniku i široj jadranskoj regiji.">
+        content="Premium tehničko održavanje obalnih vila, bazena, jacuzzija, MEP sustava i komercijalnih objekata u Dubrovniku i široj jadranskoj regiji.">
     <meta property="og:url" content="https://villacarecollective.com/index-hr.html">
     <meta property="og:image" content="https://villacarecollective.com/images/Villaheroimage.webp">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "name": "Villa Care Collective",
+      "url": "https://villacarecollective.com/index-hr.html",
+      "email": "info@villacarecollective.com",
+      "image": "https://villacarecollective.com/images/Villaheroimage.webp",
+      "description": "Inženjersko tehničko održavanje luksuznih obalnih vila, bazena, jacuzzija, MEP sustava i komercijalnih objekata u Dubrovniku.",
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Dubrovačko-neretvanska županija, Hrvatska"
+      }
+    }
+    </script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -64,11 +81,31 @@
                     </div>
                     <nav id="primary-nav" class="header-nav" aria-label="Glavna">
                         <ul class="header-nav-list" role="list">
-                            <li><a href="#" class="current">Početna</a></li>
+                            <li><a href="#" class="current" aria-current="page">Početna</a></li>
                             <li><a href="#philosophy">Filozofija</a></li>
                         </ul>
                         <ul class="header-nav-list" role="list">
-                            <li><a href="#services">Usluge</a></li>
+                            <li class="nav-dropdown">
+                                <button type="button" class="nav-dropdown-trigger" aria-expanded="false"
+                                    aria-controls="services-submenu" popovertarget="services-submenu">
+                                    <span>Usluge</span>
+                                    <span class="nav-dropdown-chevron" aria-hidden="true"></span>
+                                </button>
+                                <ul id="services-submenu" class="nav-submenu" role="list">
+                                    <li><a href="#services">Pregled svih usluga</a></li>
+                                    <li class="submenu-divider" role="separator"></li>
+                                    <li class="submenu-label">Usluge za vile</li>
+                                    <li><a href="usluge/sustavi-bazena-i-jacuzzija.html">Sustavi bazena i jacuzzija</a></li>
+                                    <li><a href="usluge/kljucni-mep-sustavi.html">Ključni MEP i HVAC sustavi</a></li>
+                                    <li><a href="usluge/zastita-procelja-i-krova.html">Zaštita pročelja i krova</a></li>
+                                    <li><a href="usluge/obalna-zastita.html">Obalna zaštita</a></li>
+                                    <li><a href="usluge/sigurnost-i-spremnost.html">Sigurnost i spremnost</a></li>
+                                    <li><a href="usluge/tehnicko-upravljanje.html">Tehničko upravljanje</a></li>
+                                    <li class="submenu-divider" role="separator"></li>
+                                    <li class="submenu-label">Poslovni sektor</li>
+                                    <li><a href="usluge/komercijalni-objekti.html">Komercijalni objekti</a></li>
+                                </ul>
+                            </li>
                             <li><a href="#contact">Kontakt</a></li>
                         </ul>
                     </nav>
@@ -195,32 +232,57 @@
                         <!-- Service Cards Grid -->
                         <div class="services-grid">
                             <div class="service-card">
-                                <h3 class="service-title">Sustavi bazena</h3>
-                                <p class="service-subtitle">Kemija vode, filtracija, grijanje i istraga curenja.</p>
+                                <h3 class="service-title">Sustavi bazena i jacuzzija</h3>
+                                <p class="service-subtitle">Fotometrijska kemija vode, filtracija, higijena grijanih jacuzzija i detekcija curenja.</p>
+                                <a href="usluge/sustavi-bazena-i-jacuzzija.html" class="service-card-link">Detaljnije <span class="service-card-arrow" aria-hidden="true">→</span></a>
                             </div>
                             <div class="service-card">
                                 <h3 class="service-title">Ključni sustavi</h3>
-                                <p class="service-subtitle">HVAC održavanje, vodoinstalacije i dijagnostika te
-                                    otklanjanje električnih kvarova.</p>
+                                <p class="service-subtitle">HVAC klimatizacija, dizalice topline, vodoinstalacije i otklanjanje električnih kvarova.</p>
+                                <a href="usluge/kljucni-mep-sustavi.html" class="service-card-link">Detaljnije <span class="service-card-arrow" aria-hidden="true">→</span></a>
                             </div>
                             <div class="service-card">
                                 <h3 class="service-title">Zaštita pročelja i krova</h3>
-                                <p class="service-subtitle">Prodor vode s krova/terase, odvodnja i nadzor stanja kamena.
-                                </p>
+                                <p class="service-subtitle">Prodor vode s krova i terasa, oborinska odvodnja i paropropusna njega kamena.</p>
+                                <a href="usluge/zastita-procelja-i-krova.html" class="service-card-link">Detaljnije <span class="service-card-arrow" aria-hidden="true">→</span></a>
                             </div>
                             <div class="service-card">
                                 <h3 class="service-title">Obalna zaštita</h3>
-                                <p class="service-subtitle">Kontrola korozije od soli i prevencija vlage/plijesni.</p>
+                                <p class="service-subtitle">Kontrola korozije od morske soli, pasivizacija inoxa i prevencija vlage i plijesni.</p>
+                                <a href="usluge/obalna-zastita.html" class="service-card-link">Detaljnije <span class="service-card-arrow" aria-hidden="true">→</span></a>
                             </div>
                             <div class="service-card">
                                 <h3 class="service-title">Sigurnost i spremnost</h3>
-                                <p class="service-subtitle">Provjere protupožarne sigurnosti, testiranje zatvaranja vode
-                                    i brzi odgovor.</p>
+                                <p class="service-subtitle">Provjere protupožarne opreme, testiranje zatvaranja vode, senzori poplave i brzi odziv.</p>
+                                <a href="usluge/sigurnost-i-spremnost.html" class="service-card-link">Detaljnije <span class="service-card-arrow" aria-hidden="true">→</span></a>
                             </div>
                             <div class="service-card">
-                                <h3 class="service-title">Upravljanje</h3>
-                                <p class="service-subtitle">Planirano preventivno održavanje, foto zapisnici i
-                                    upravljanje dobavljačima.</p>
+                                <h3 class="service-title">Tehničko upravljanje</h3>
+                                <p class="service-subtitle">Planirano preventivno održavanje, foto-zapisnici, trijaža prioriteta i nadzor izvođača.</p>
+                                <a href="usluge/tehnicko-upravljanje.html" class="service-card-link">Detaljnije <span class="service-card-arrow" aria-hidden="true">→</span></a>
+                            </div>
+                        </div>
+
+                        <!-- Commercial Buildings Spotlight -->
+                        <div class="commercial-spotlight">
+                            <div class="commercial-spotlight-body">
+                                <span class="commercial-badge">Poslovni sektor</span>
+                                <h3>Tehničko održavanje komercijalnih objekata</h3>
+                                <p>Strukturirani Hard Facility Management za boutique hotele, poslovne zgrade, trgovine, poliklinike i marine na području Dubrovnika—preventivni MEP i HVAC inženjering uz vođenje svih zakonski propisanih ispitivanja u RH.</p>
+                                <ul class="commercial-tags" role="list">
+                                    <li>AHU i VRF HVAC</li>
+                                    <li>Elektro i IR termografija</li>
+                                    <li>Vatrodojava i hidranti</li>
+                                    <li>Zakonski upisnici</li>
+                                </ul>
+                                <div>
+                                    <a href="usluge/komercijalni-objekti.html" class="button">Komercijalno održavanje</a>
+                                </div>
+                            </div>
+                            <div class="commercial-spotlight-media">
+                                <img src="images/commercial_buildings.jpg"
+                                    alt="Suvremeni obalni poslovni i hotelski kompleks u Dubrovniku" loading="lazy"
+                                    width="800" height="800">
                             </div>
                         </div>
 
@@ -301,11 +363,13 @@
                                     autocomplete="tel">
                             </span>
                             <span class="input-item select-item">
-                                <label for="field-pool" class="visually-hidden">Imate li bazen?</label>
+                                <label for="field-pool" class="visually-hidden">Vrsta objekta ili sustava</label>
                                 <select id="field-pool" name="pool">
-                                    <option value="" disabled selected>bazen?</option>
-                                    <option value="Da">Da</option>
-                                    <option value="Ne">Ne</option>
+                                    <option value="" disabled selected>vrsta objekta?</option>
+                                    <option value="Vila s bazenom i jacuzzijem">Vila + bazen i jacuzzi</option>
+                                    <option value="Vila s bazenom">Vila + bazen</option>
+                                    <option value="Vila bez bazena">Vila bez bazena</option>
+                                    <option value="Komercijalni objekt / hotel">Komercijalni objekt / hotel</option>
                                 </select>
                             </span>
                             <span class="input-item">
@@ -326,29 +390,44 @@
         <!-- Footer -->
         <footer class="footer">
             <div class="holder">
-                <div class="footer-top">
-                    <div class="footer-logo">Villa Care Collective</div>
+                <div class="footer-columns">
+                    <div>
+                        <div class="footer-brand-title">Villa Care Collective</div>
+                        <p class="footer-brand-desc">Specijalizirani za tehničko održavanje obalnih vila, bazena, jacuzzija i komercijalnih objekata u Dubrovačko-neretvanskoj županiji.</p>
+                        <a href="mailto:info@villacarecollective.com" class="footer-email">info@villacarecollective.com</a>
+                    </div>
+                    <nav aria-label="Usluge za vile">
+                        <div class="footer-col-heading">Usluge za vile</div>
+                        <ul class="footer-links" role="list">
+                            <li><a href="usluge/sustavi-bazena-i-jacuzzija.html">Sustavi bazena i jacuzzija</a></li>
+                            <li><a href="usluge/kljucni-mep-sustavi.html">Ključni MEP sustavi</a></li>
+                            <li><a href="usluge/zastita-procelja-i-krova.html">Zaštita pročelja i krova</a></li>
+                            <li><a href="usluge/obalna-zastita.html">Obalna zaštita</a></li>
+                            <li><a href="usluge/sigurnost-i-spremnost.html">Sigurnost i spremnost</a></li>
+                            <li><a href="usluge/tehnicko-upravljanje.html">Tehničko upravljanje</a></li>
+                        </ul>
+                    </nav>
+                    <nav aria-label="Poslovni objekti i brošure">
+                        <div class="footer-col-heading">Poslovni i brošure</div>
+                        <ul class="footer-links" role="list">
+                            <li><a href="usluge/komercijalni-objekti.html">Komercijalni objekti</a></li>
+                            <li><a href="Brochure/index-hr.html">Brošura usluga</a></li>
+                            <li><a href="Brochure/slides-hr.html">Prezentacija metodologije</a></li>
+                        </ul>
+                    </nav>
                     <nav aria-label="Podnožje">
-                        <ul class="footer-nav" role="list">
-                            <li><a href="#">Početna</a></li>
+                        <div class="footer-col-heading">Navigacija</div>
+                        <ul class="footer-links" role="list">
+                            <li><a href="#" aria-current="page">Početna</a></li>
                             <li><a href="#philosophy">Filozofija</a></li>
                             <li><a href="#services">Usluge</a></li>
                             <li><a href="#contact">Kontakt</a></li>
                         </ul>
                     </nav>
                 </div>
-                <div class="footer-text">
-                    <p>Specijalizirani za tehničko održavanje vila i kuća na obali u Dubrovačko-neretvanskoj županiji.
-                        Naše usluge uključuju sustave bazena, MEP, zaštitu vanjske konstrukcije objekta i sveobuhvatno
-                        upravljanje nekretninom za zahtjevne vlasnike.</p>
-                </div>
                 <div class="footer-bottom">
                     <div class="footer-copy">
                         <div class="copyright">Copyright © 2026 Villa Care Collective. Sva prava pridržana.</div>
-                        <div class="privacy">
-                            <a href="#">Politika privatnosti</a>
-                            <a href="#">Uvjeti korištenja</a>
-                        </div>
                     </div>
                 </div>
             </div>
