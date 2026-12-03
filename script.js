@@ -153,23 +153,24 @@ document.addEventListener('DOMContentLoaded', function () {
             });
         });
 
-        // Service Cards Stagger Animation
-        const serviceCards = document.querySelectorAll('.service-card');
-        if (serviceCards.length > 0) {
+        // Service Cards Stagger Animation (supports both .services-grid and .related-grid)
+        const cardsContainer = document.querySelector('.services-grid, .related-grid');
+        const serviceCards = cardsContainer ? cardsContainer.querySelectorAll('.service-card') : [];
+        if (cardsContainer && serviceCards.length > 0) {
             gsap.fromTo(serviceCards,
                 {
                     opacity: 0,
-                    y: 40
+                    y: 28
                 },
                 {
                     opacity: 1,
                     y: 0,
-                    duration: 0.6,
-                    stagger: 0.1,
+                    duration: 0.55,
+                    stagger: 0.08,
                     ease: "power2.out",
                     scrollTrigger: {
-                        trigger: ".services-grid",
-                        start: "top 75%",
+                        trigger: cardsContainer,
+                        start: "top 92%",
                         once: true
                     }
                 }
@@ -182,20 +183,45 @@ document.addEventListener('DOMContentLoaded', function () {
             gsap.fromTo(block,
                 {
                     opacity: 0,
-                    y: 60
+                    y: 40
                 },
                 {
                     opacity: 1,
                     y: 0,
-                    duration: 0.8,
+                    duration: 0.7,
                     ease: "power2.out",
                     scrollTrigger: {
                         trigger: block,
-                        start: "top 75%",
+                        start: "top 90%",
                         once: true
                     }
                 }
             );
+        });
+
+        // IntersectionObserver safeguard so content-visibility: auto & anchor jumps always reveal elements
+        if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) return;
+                    const el = entry.target;
+                    if (el.classList.contains('reveal')) el.classList.add('animate');
+                    if (el.classList.contains('slogan-text')) el.classList.add('active');
+                    if (el.classList.contains('line-wrap')) {
+                        const dash = el.querySelector('.line-dash');
+                        if (dash) dash.classList.add('animate');
+                    }
+                    io.unobserve(el);
+                });
+            }, { threshold: 0.05 });
+
+            reveals.forEach(el => io.observe(el));
+            if (sloganText) io.observe(sloganText);
+            document.querySelectorAll('.line-wrap').forEach(el => io.observe(el));
+        }
+
+        window.addEventListener('load', () => {
+            ScrollTrigger.refresh();
         });
     }
 
