@@ -292,9 +292,9 @@
             </section>
 
             <!-- Consultation Inquiry -->
-            <section id="contact" class="join">
+                        <section id="contact" class="join" aria-labelledby="contact-heading">
                 <div class="holder reveal">
-                    <h2>
+                    <h2 id="contact-heading">
                         <div class="text-wrap">
                             <div class="text-inner">Osigurajte besprijekoran rad vaše vile</div>
                         </div>
@@ -303,54 +303,69 @@
                         <div class="key-wrap">
                             <div class="key"></div>
                         </div>
-                        <form id="inquiryForm" action="https://formspree.io/f/xvzbbzez" method="POST">
-                            <input type="text" name="_gotcha" style="display:none" tabindex="-1" aria-hidden="true"
-                                autocomplete="off">
-                            <input type="hidden" name="_subject"
-                                value="Upit za klimu, vodu i struju - Villa Care Collective (HR)">
-                            <div class="input-box">
-                                <span class="input-item">
-                                    <label for="field-name" class="visually-hidden">Ime i prezime (obavezno)</label>
-                                    <input id="field-name" type="text" name="name" placeholder="ime i prezime"
-                                        autocomplete="name" data-error="name-error" required>
-                                    <span id="name-error" class="field-error">Molimo unesite ime i prezime.</span>
-                                </span>
-                                <span class="input-item">
-                                    <label for="field-email" class="visually-hidden">Email adresa (obavezno)</label>
-                                    <input id="field-email" type="email" name="email" placeholder="email"
-                                        autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false"
-                                        data-error="email-error" required>
-                                    <span id="email-error" class="field-error">Molimo unesite ispravnu email adresu.</span>
-                                </span>
-                                <span class="input-item">
-                                    <label for="field-location" class="visually-hidden">Lokacija vile</label>
-                                    <input id="field-location" type="text" name="location" placeholder="lokacija vile">
-                                </span>
-                                <span class="input-item">
-                                    <label for="field-phone" class="visually-hidden">Broj telefona</label>
-                                    <input id="field-phone" type="tel" name="phone" placeholder="broj telefona"
-                                        autocomplete="tel">
-                                </span>
-                                <span class="input-item select-item">
-                                    <label for="field-pool" class="visually-hidden">Što vas zanima?</label>
-                                    <select id="field-pool" name="system_focus">
-                                        <option value="" disabled selected>kako vam možemo pomoći?</option>
-                                        <option value="Kompletna briga o sustavima">Kompletna briga o sustavima</option>
-                                        <option value="Klimatizacija i grijanje">Klimatizacija i grijanje</option>
-                                        <option value="Vodovod i topla voda">Vodovod i topla voda</option>
-                                        <option value="Struja i rasvjeta">Struja i rasvjeta</option>
-                                    </select>
-                                </span>
-                                <span class="input-item">
-                                    <label for="field-message" class="visually-hidden">Poruka</label>
-                                    <input id="field-message" type="text" name="message" placeholder="poruka">
-                                </span>
-                            </div>
-                            <div class="form-button">
-                                <button class="button" type="submit">Zatražite ponudu</button>
-                                <div id="form-status" class="visually-hidden" aria-live="polite"></div>
-                            </div>
-                        </form>
+                        <p class="join-lead">Ostavite nam nekoliko osnovnih podataka o svom objektu—odgovaramo osobno u roku od jednog radnog dana.</p>
+                        <div class="join-form-card">
+                            <form id="inquiryForm" action="https://formspree.io/f/xvzbbzez" method="POST">
+                                <input type="text" name="_gotcha" style="display:none" tabindex="-1" aria-hidden="true" autocomplete="off">
+                                <input type="hidden" name="_subject" value="Upit za klimu, vodu i struju - Villa Care Collective (HR)">
+                                <div class="input-box">
+                                    <div class="input-item">
+                                        <label for="field-name" class="field-label">Ime i prezime <span class="req-mark" aria-hidden="true">*</span></label>
+                                        <input id="field-name" type="text" name="name" placeholder="npr. Ivan Horvat" autocomplete="name" enterkeyhint="next" data-error="name-error" required>
+                                        <span id="name-error" class="field-error">Molimo unesite svoje ime ili naziv tvrtke.</span>
+                                    </div>
+                                    <div class="input-item">
+                                        <label for="field-email" class="field-label">Email adresa <span class="req-mark" aria-hidden="true">*</span></label>
+                                        <input id="field-email" type="email" name="email" placeholder="ime@domena.com" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" data-error="email-error" required>
+                                        <span id="email-error" class="field-error">Molimo unesite ispravnu email adresu.</span>
+                                    </div>
+                                    <div class="input-item">
+                                        <label for="field-phone" class="field-label">Telefon ili WhatsApp <span class="opt-tag">(opcionalno)</span></label>
+                                        <input id="field-phone" type="tel" name="phone" placeholder="+385 91 ..." autocomplete="tel" enterkeyhint="next">
+                                    </div>
+                                    <div class="input-item select-item">
+                                        <label for="field-pool" class="field-label">Područje interesa</label>
+                                        <div class="select-wrap">
+                                            <select id="field-pool" name="system_focus">
+                                                    <option value="" selected>Odaberite opciju</option>
+                                                    <option value="Kompletna briga o sustavima">Kompletna briga o sustavima</option>
+                                                    <option value="Klimatizacija i grijanje">Klimatizacija i grijanje</option>
+                                                    <option value="Vodovod i topla voda">Vodovod i topla voda</option>
+                                                    <option value="Struja i rasvjeta">Struja i rasvjeta</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="input-item">
+                                        <label for="field-location" class="field-label">Lokacija ili kvart vile</label>
+                                        <input id="field-location" type="text" name="location" placeholder="npr. Lozica, Lapad, Sveti Jakov, Cavtat" autocomplete="street-address" enterkeyhint="next">
+                                    </div>
+                                    <div class="input-item">
+                                        <label for="field-gmaps" class="field-label">Google Maps lokacija <span class="opt-tag">(opcionalno)</span></label>
+                                        <input id="field-gmaps" type="text" name="google_maps_location" placeholder="Zalijepite Google Maps poveznicu ili koordinate" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next">
+                                        <div class="loc-actions">
+                                            <button type="button" id="use-gps-btn" class="loc-pill">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/><circle cx="12" cy="12" r="8"/></svg>
+                                                <span>Koristi moju lokaciju</span>
+                                            </button>
+                                            <a href="https://www.google.com/maps/@42.6507,18.0944,12z" target="_blank" rel="noopener noreferrer" class="loc-pill">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+                                                <span>Otvori Google Maps ↗</span>
+                                            </a>
+                                        </div>
+                                        <div id="gmaps-preview" class="gmaps-preview" aria-live="polite" hidden></div>
+                                    </div>
+                                    <div class="input-item full-width">
+                                        <label for="field-message" class="field-label">Kako vam možemo pomoći? <span class="opt-tag">(opcionalno)</span></label>
+                                        <textarea id="field-message" name="message" rows="3" placeholder="Kratko opišite svoju vilu, bazen/jacuzzi ili što biste željeli da pregledamo..."></textarea>
+                                    </div>
+                                </div>
+                                <div class="form-button">
+                                    <button class="button" type="submit">Zatražite ponudu</button>
+                                    <div id="form-status" class="form-status-banner" role="status" aria-live="polite" hidden></div>
+                                    <p class="form-direct-note">Ili nam pišite izravno na <a href="mailto:info@villacarecollective.com">info@villacarecollective.com</a></p>
+                                </div>
+                            </form>
+                        </div>
                     </div>
                 </div>
             </section>

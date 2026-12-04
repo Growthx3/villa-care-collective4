@@ -292,9 +292,9 @@
             </section>
 
             <!-- Consultation Inquiry -->
-            <section id="contact" class="join">
+                        <section id="contact" class="join" aria-labelledby="contact-heading">
                 <div class="holder reveal">
-                    <h2>
+                    <h2 id="contact-heading">
                         <div class="text-wrap">
                             <div class="text-inner">Request a Tailored Building Proposal</div>
                         </div>
@@ -303,54 +303,69 @@
                         <div class="key-wrap">
                             <div class="key"></div>
                         </div>
-                        <form id="inquiryForm" action="https://formspree.io/f/xvzbbzez" method="POST">
-                            <input type="text" name="_gotcha" style="display:none" tabindex="-1" aria-hidden="true"
-                                autocomplete="off">
-                            <input type="hidden" name="_subject"
-                                value="Commercial Building Inquiry - Villa Care Collective (EN)">
-                            <div class="input-box">
-                                <span class="input-item">
-                                    <label for="field-name" class="visually-hidden">Name &amp; Company (required)</label>
-                                    <input id="field-name" type="text" name="name" placeholder="name / company"
-                                        autocomplete="name" data-error="name-error" required>
-                                    <span id="name-error" class="field-error">Please enter your name or company.</span>
-                                </span>
-                                <span class="input-item">
-                                    <label for="field-email" class="visually-hidden">Business Email (required)</label>
-                                    <input id="field-email" type="email" name="email" placeholder="business email"
-                                        autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false"
-                                        data-error="email-error" required>
-                                    <span id="email-error" class="field-error">Please enter a valid email address.</span>
-                                </span>
-                                <span class="input-item">
-                                    <label for="field-location" class="visually-hidden">Property Location</label>
-                                    <input id="field-location" type="text" name="location" placeholder="property location">
-                                </span>
-                                <span class="input-item">
-                                    <label for="field-phone" class="visually-hidden">Phone Number</label>
-                                    <input id="field-phone" type="tel" name="phone" placeholder="phone number"
-                                        autocomplete="tel">
-                                </span>
-                                <span class="input-item select-item">
-                                    <label for="field-pool" class="visually-hidden">Property Type</label>
-                                    <select id="field-pool" name="commercial_asset_type">
-                                        <option value="" disabled selected>property type?</option>
-                                        <option value="Boutique Hotel / Hospitality">Boutique Hotel / Hospitality</option>
-                                        <option value="Office / Clinic">Office / Clinic</option>
-                                        <option value="Retail / Mixed-Use">Retail / Mixed-Use</option>
-                                        <option value="Other Commercial Property">Other Commercial Property</option>
-                                    </select>
-                                </span>
-                                <span class="input-item">
-                                    <label for="field-message" class="visually-hidden">How can we help?</label>
-                                    <input id="field-message" type="text" name="message" placeholder="how can we help?">
-                                </span>
-                            </div>
-                            <div class="form-button">
-                                <button class="button" type="submit">Request Proposal</button>
-                                <div id="form-status" class="visually-hidden" aria-live="polite"></div>
-                            </div>
-                        </form>
+                        <p class="join-lead">Share a few details about your property—we reply personally within one business day.</p>
+                        <div class="join-form-card">
+                            <form id="inquiryForm" action="https://formspree.io/f/xvzbbzez" method="POST">
+                                <input type="text" name="_gotcha" style="display:none" tabindex="-1" aria-hidden="true" autocomplete="off">
+                                <input type="hidden" name="_subject" value="Commercial Building Inquiry - Villa Care Collective (EN)">
+                                <div class="input-box">
+                                    <div class="input-item">
+                                        <label for="field-name" class="field-label">Full Name or Company <span class="req-mark" aria-hidden="true">*</span></label>
+                                        <input id="field-name" type="text" name="name" placeholder="e.g. Alex Morgan / Hotel Adria" autocomplete="name" enterkeyhint="next" data-error="name-error" required>
+                                        <span id="name-error" class="field-error">Please enter your name.</span>
+                                    </div>
+                                    <div class="input-item">
+                                        <label for="field-email" class="field-label">Work Email <span class="req-mark" aria-hidden="true">*</span></label>
+                                        <input id="field-email" type="email" name="email" placeholder="name@example.com" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" data-error="email-error" required>
+                                        <span id="email-error" class="field-error">Please enter a valid email address.</span>
+                                    </div>
+                                    <div class="input-item">
+                                        <label for="field-phone" class="field-label">Phone or WhatsApp <span class="opt-tag">(optional)</span></label>
+                                        <input id="field-phone" type="tel" name="phone" placeholder="+385 91 ..." autocomplete="tel" enterkeyhint="next">
+                                    </div>
+                                    <div class="input-item select-item">
+                                        <label for="field-pool" class="field-label">Building Type</label>
+                                        <div class="select-wrap">
+                                            <select id="field-pool" name="commercial_asset_type">
+                                                    <option value="" selected>Select an option</option>
+                                                    <option value="Boutique Hotel / Hospitality">Boutique Hotel / Hospitality</option>
+                                                    <option value="Office / Clinic">Office / Clinic</option>
+                                                    <option value="Retail / Mixed-Use">Retail / Mixed-Use</option>
+                                                    <option value="Other Commercial Property">Other Commercial Property</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="input-item">
+                                        <label for="field-location" class="field-label">Building Area or Address</label>
+                                        <input id="field-location" type="text" name="location" placeholder="e.g. Lozica, Lapad, Sveti Jakov, Cavtat" autocomplete="street-address" enterkeyhint="next">
+                                    </div>
+                                    <div class="input-item">
+                                        <label for="field-gmaps" class="field-label">Google Maps Pin <span class="opt-tag">(optional)</span></label>
+                                        <input id="field-gmaps" type="text" name="google_maps_location" placeholder="Paste Google Maps link or coordinates" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next">
+                                        <div class="loc-actions">
+                                            <button type="button" id="use-gps-btn" class="loc-pill">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/><circle cx="12" cy="12" r="8"/></svg>
+                                                <span>Use current location</span>
+                                            </button>
+                                            <a href="https://www.google.com/maps/@42.6507,18.0944,12z" target="_blank" rel="noopener noreferrer" class="loc-pill">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+                                                <span>Open Google Maps ↗</span>
+                                            </a>
+                                        </div>
+                                        <div id="gmaps-preview" class="gmaps-preview" aria-live="polite" hidden></div>
+                                    </div>
+                                    <div class="input-item full-width">
+                                        <label for="field-message" class="field-label">How Can We Help? <span class="opt-tag">(optional)</span></label>
+                                        <textarea id="field-message" name="message" rows="3" placeholder="Briefly describe your building, key systems, or preferred start date..."></textarea>
+                                    </div>
+                                </div>
+                                <div class="form-button">
+                                    <button class="button" type="submit">Request Proposal</button>
+                                    <div id="form-status" class="form-status-banner" role="status" aria-live="polite" hidden></div>
+                                    <p class="form-direct-note">Or email us directly at <a href="mailto:info@villacarecollective.com">info@villacarecollective.com</a></p>
+                                </div>
+                            </form>
+                        </div>
                     </div>
                 </div>
             </section>

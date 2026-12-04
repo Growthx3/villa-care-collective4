@@ -1227,119 +1227,193 @@ h3 {
    Join / Contact Section
    ======================================== */
 .join {
-    padding: 120px 0;
+    padding: clamp(5rem, 9vw, 7.5rem) 0;
     content-visibility: auto;
-    contain-intrinsic-size: auto 700px;
+    contain-intrinsic-size: auto 760px;
 }
 
 .join h2 {
-    margin: 0 0 35px;
+    margin: 0 0 1rem;
 }
 
 .join-form {
     position: relative;
-    max-width: 900px;
+    max-width: 920px;
     margin: 0 auto;
 }
 
 .join-form .key-wrap {
-    margin: 0 0 60px;
+    margin: 0 0 1.5rem;
 }
 
 .join-form .key {
     margin: 0 auto;
 }
 
+.join-lead {
+    text-align: center;
+    max-width: 56ch;
+    margin: 0 auto 2.5rem;
+    color: rgba(242, 241, 237, 0.78);
+    font-size: clamp(0.95rem, 0.9rem + 0.25vw, 1.0625rem);
+    line-height: 1.65;
+    text-wrap: pretty;
+}
+
+.join-form-card {
+    background: rgba(26, 47, 40, 0.45);
+    border: 1px solid rgba(191, 161, 121, 0.28);
+    padding: clamp(1.75rem, 4vw, 3.25rem);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+}
+
 .input-box {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem 2rem;
 }
 
 .input-item {
-    width: calc(50% - 20px);
-    margin: 0 0 40px;
-}
-
-.input-item input {
-    display: block;
-    width: 100%;
-    height: 40px;
-    padding: 0 0 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-inline-size: 0;
     margin: 0;
-    font-family: 'Jost', Arial, sans-serif;
-    font-size: clamp(0.875rem, 0.8rem + 0.3vw, 1rem);
-    font-weight: 400;
-    color: var(--c1);
+}
+
+.input-item.full-width {
+    grid-column: 1 / -1;
+}
+
+.field-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-block-end: 0.45rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
-    letter-spacing: 0.05em;
-    background: transparent;
-    border: none;
-    border-bottom: 0.5px solid var(--c1);
-    outline: none;
-    transition: border-color 0.3s ease;
+    color: rgba(242, 241, 237, 0.86);
 }
 
-.input-item input:focus {
-    border-bottom-color: var(--c2);
+.field-label .req-mark {
+    color: var(--c2);
 }
 
-.input-item input::placeholder {
-    color: rgba(242, 241, 237, 0.3);
+.field-label .opt-tag {
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    text-transform: none;
+    color: rgba(242, 241, 237, 0.52);
+}
+
+.input-item :is(input, select, textarea) {
+    width: 100%;
+    min-block-size: 48px;
+    padding: 0.75rem 0.9rem;
+    margin: 0;
+    box-sizing: border-box;
+    font: inherit;
+    font-size: max(1rem, 1em);
+    font-weight: 400;
+    line-height: 1.45;
+    color: var(--c1);
+    text-transform: none;
+    letter-spacing: 0.01em;
+    background: rgba(19, 38, 32, 0.72);
+    border: 1px solid rgba(242, 241, 237, 0.24);
+    border-radius: 0;
+    transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.input-item :is(input, textarea) {
+    display: block;
+}
+
+.input-item :is(input, select, textarea):hover {
+    border-color: rgba(191, 161, 121, 0.55);
+}
+
+.input-item :is(input, select, textarea):focus-visible {
+    border-color: var(--c2);
+    background: rgba(19, 38, 32, 0.95);
+    outline: 2px solid var(--c2);
+    outline-offset: 2px;
+}
+
+.input-item :is(input, textarea)::placeholder {
+    color: rgba(242, 241, 237, 0.42);
+}
+
+/* Auto-fitting message textarea (MWG form-fields-automatically-fit-contents) */
+.input-item textarea {
+    field-sizing: content;
+    width: 100%;
+    height: auto;
+    min-block-size: 3.5lh;
+    max-block-size: 10lh;
+    resize: vertical;
+}
+
+/* Autofill styling without layout shift (MWG autofill-highlight-inputs) */
+.input-item :is(input, select, textarea):is(:autofill, :-webkit-autofill) {
+    box-shadow:
+        inset 0 0 0 2px rgba(191, 161, 121, 0.65),
+        inset 0 0 0 100vmax #172e27;
+    -webkit-text-fill-color: var(--c1);
+    caret-color: var(--c1);
+    border-color: var(--c2);
+}
+
+.input-item :is(input, select, textarea):is(:autofill, :-webkit-autofill):focus-visible {
+    outline: 2px solid var(--c1);
+    outline-offset: 3px;
 }
 
 .input-item.select-item {
     position: relative;
 }
 
-.input-item.select-item::after {
-    content: "";
-    position: absolute;
-    right: 4px;
-    top: 12px;
-    width: 7px;
-    height: 7px;
-    border-right: 1px solid rgba(242, 241, 237, 0.5);
-    border-bottom: 1px solid rgba(242, 241, 237, 0.5);
-    rotate: 45deg;
-    pointer-events: none;
-    transition: border-color 0.3s ease;
+.select-wrap {
+    position: relative;
 }
 
-.input-item.select-item:focus-within::after {
+.select-wrap::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: 1rem;
+    inset-block-start: 50%;
+    width: 7px;
+    height: 7px;
+    border-right: 1.5px solid rgba(242, 241, 237, 0.7);
+    border-bottom: 1.5px solid rgba(242, 241, 237, 0.7);
+    translate: 0 -65%;
+    rotate: 45deg;
+    pointer-events: none;
+    transition: border-color 0.25s ease;
+}
+
+.select-wrap:focus-within::after {
     border-color: var(--c2);
 }
 
 .input-item select {
-    display: block;
-    width: 100%;
-    height: 40px;
-    padding: 0 24px 15px 0;
-    margin: 0;
-    font-family: 'Jost', Arial, sans-serif;
-    font-size: clamp(0.875rem, 0.8rem + 0.3vw, 1rem);
-    font-weight: 400;
-    color: rgba(242, 241, 237, 0.3);
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    background: transparent;
-    border: none;
-    border-bottom: 0.5px solid var(--c1);
-    border-radius: 0;
-    outline: none;
+    height: 48px;
+    padding-inline-end: 2.5rem;
+    color: rgba(242, 241, 237, 0.55);
     cursor: pointer;
     -webkit-appearance: none;
     -moz-appearance: none;
     appearance: none;
-    transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.input-item select::picker-icon {
+    display: none;
 }
 
 .input-item select.has-value {
     color: var(--c1);
-}
-
-.input-item select:focus {
-    border-bottom-color: var(--c2);
 }
 
 .input-item select option {
@@ -1347,26 +1421,94 @@ h3 {
     color: var(--c1);
 }
 
+/* Google Maps Location Quick Actions & Live Preview */
+.loc-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.85rem;
+    margin-block-start: 0.55rem;
+}
+
+.loc-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-block-size: 38px;
+    padding: 0.35rem 0.75rem;
+    font: inherit;
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    color: var(--c2);
+    background: rgba(191, 161, 121, 0.1);
+    border: 1px solid rgba(191, 161, 121, 0.32);
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.loc-pill:hover {
+    background: rgba(191, 161, 121, 0.22);
+    border-color: var(--c2);
+    color: var(--c1);
+}
+
+.loc-pill:focus-visible {
+    outline: 2px solid var(--c2);
+    outline-offset: 2px;
+}
+
+.loc-pill svg {
+    width: 13px;
+    height: 13px;
+    flex-shrink: 0;
+}
+
+.gmaps-preview {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-block-start: 0.5rem;
+    font-size: 0.78rem;
+    color: #9fd6b6;
+}
+
+.gmaps-preview[hidden] {
+    display: none;
+}
+
+.gmaps-preview a {
+    color: var(--c2);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 /* Validation after interaction (:user-invalid) */
-.input-item :is(input, select):is(:user-invalid, .user-invalid-fallback) {
-    border-bottom-color: #e57373;
+.input-item :is(input, select, textarea):is(:user-invalid, .user-invalid-fallback) {
+    border-color: #e57373;
 }
 
 .field-error {
     display: none;
-    margin-top: 8px;
-    font-size: 0.75rem;
-    letter-spacing: 0.05em;
-    color: #e57373;
+    margin-block-start: 0.45rem;
+    font-size: 0.78rem;
+    line-height: 1.4;
+    color: #ef9a9a;
 }
 
-.input-item :is(input, select):is(:user-invalid, .user-invalid-fallback) ~ .field-error {
+.input-item :is(input, select, textarea):is(:user-invalid, .user-invalid-fallback) ~ .field-error {
     display: block;
 }
 
 @media (pointer: coarse) {
-    .input-item :is(input, select) {
-        min-height: 48px;
+    .input-item :is(input, select, textarea) {
+        min-block-size: 52px;
+    }
+
+    .loc-pill {
+        min-block-size: 40px;
+        padding: 0.4rem 0.75rem;
     }
 
     .button {
@@ -1377,8 +1519,47 @@ h3 {
 }
 
 .form-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
     text-align: center;
-    margin-top: 20px;
+    margin-block-start: 2rem;
+}
+
+.form-status-banner {
+    max-width: 54ch;
+    padding: 0.85rem 1.25rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    border: 1px solid rgba(191, 161, 121, 0.45);
+    background: rgba(19, 38, 32, 0.9);
+    color: var(--c1);
+}
+
+.form-status-banner[hidden] {
+    display: none;
+}
+
+.form-status-banner.is-error {
+    border-color: rgba(229, 115, 115, 0.65);
+    color: #ffcdd2;
+}
+
+.form-direct-note {
+    font-size: 0.8125rem;
+    color: rgba(242, 241, 237, 0.62);
+}
+
+.form-direct-note a {
+    color: var(--c2);
+    border-bottom: 1px solid rgba(191, 161, 121, 0.4);
+    padding-bottom: 1px;
+}
+
+.form-direct-note a:hover {
+    color: var(--c1);
+    border-color: var(--c1);
 }
 
 /* ========================================
@@ -1972,29 +2153,29 @@ h3 {
 
     /* Join / Contact Form */
     .join {
-        padding: 80px 0;
+        padding: 4.5rem 0;
     }
 
-    .join-form .key-wrap {
-        margin: 0 0 40px;
+    .join-form-card {
+        padding: 1.5rem 1.25rem;
     }
 
     .input-box {
-        gap: 20px;
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
     }
 
-    .input-item {
-        width: 100%;
-        margin: 0;
-    }
-
-    .input-item input,
-    .input-item select {
-        font-size: 16px;
+    .loc-pill {
+        min-block-size: 48px;
+        padding: 0.5rem 0.85rem;
     }
 
     .form-button {
-        margin-top: 40px;
+        margin-block-start: 1.5rem;
+    }
+
+    .form-button .button {
+        width: 100%;
     }
 
     /* Footer */

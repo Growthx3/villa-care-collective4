@@ -452,13 +452,101 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
     // ========================================
+    // Google Maps Pin Helper & Live Preview
+    // ========================================
+    const gmapsInput = document.getElementById('field-gmaps');
+    const gmapsPreview = document.getElementById('gmaps-preview');
+    const useGpsBtn = document.getElementById('use-gps-btn');
+    const isHR = document.documentElement.lang === 'hr';
+
+    const resolveMapsUrl = (raw) => {
+        const val = (raw || '').trim();
+        if (!val) return '';
+        if (/^https?:\/\//i.test(val)) return val;
+        const coordMatch = val.match(/^(-?\d{1,2}\.\d+)\s*,\s*(-?\d{1,3}\.\d+)$/);
+        if (coordMatch) {
+            return `https://www.google.com/maps?q=${coordMatch[1]},${coordMatch[2]}`;
+        }
+        return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(val)}`;
+    };
+
+    const updateGmapsPreview = () => {
+        if (!gmapsInput || !gmapsPreview) return;
+        const val = gmapsInput.value.trim();
+        if (!val) {
+            gmapsPreview.hidden = true;
+            gmapsPreview.textContent = '';
+            return;
+        }
+        const href = resolveMapsUrl(val);
+        gmapsPreview.hidden = false;
+        gmapsPreview.textContent = '';
+        const checkText = document.createElement('span');
+        checkText.textContent = isHR ? '✓ Google lokacija dodana · ' : '✓ Google location attached · ';
+        const link = document.createElement('a');
+        link.href = href;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = isHR ? 'Provjeri pin ↗' : 'Preview pin ↗';
+        gmapsPreview.append(checkText, link);
+    };
+
+    if (gmapsInput) {
+        gmapsInput.addEventListener('input', updateGmapsPreview);
+        gmapsInput.addEventListener('change', updateGmapsPreview);
+        updateGmapsPreview();
+    }
+
+    if (useGpsBtn && gmapsInput) {
+        useGpsBtn.addEventListener('click', () => {
+            if (!('geolocation' in navigator)) {
+                if (gmapsPreview) {
+                    gmapsPreview.hidden = false;
+                    gmapsPreview.textContent = isHR
+                        ? 'Lokacija nije dostupna u pregledniku—otvorite Google Maps i zalijepite poveznicu.'
+                        : 'Browser location unavailable—open Google Maps to copy and paste a pin link.';
+                }
+                return;
+            }
+            const originalLabel = useGpsBtn.querySelector('span');
+            const prevText = originalLabel ? originalLabel.textContent : '';
+            if (originalLabel) originalLabel.textContent = isHR ? 'Tražim lokaciju...' : 'Locating...';
+            useGpsBtn.disabled = true;
+
+            navigator.geolocation.getCurrentPosition(
+                (pos) => {
+                    const lat = pos.coords.latitude.toFixed(6);
+                    const lng = pos.coords.longitude.toFixed(6);
+                    gmapsInput.value = `https://www.google.com/maps?q=${lat},${lng}`;
+                    updateGmapsPreview();
+                    if (originalLabel) originalLabel.textContent = prevText;
+                    useGpsBtn.disabled = false;
+                },
+                () => {
+                    if (gmapsPreview) {
+                        gmapsPreview.hidden = false;
+                        gmapsPreview.textContent = isHR
+                            ? 'Pristup lokaciji odbijen—kliknite "Otvori Google Maps" i zalijepite poveznicu.'
+                            : 'Location permission declined—click "Open Google Maps" to drop a pin and paste the link.';
+                    }
+                    if (originalLabel) originalLabel.textContent = prevText;
+                    useGpsBtn.disabled = false;
+                },
+                { enableHighAccuracy: true, timeout: 10000 }
+            );
+        });
+    }
+
+    // ========================================
     // Form Validation & Submission Handler
     // ========================================
     const form = document.getElementById('inquiryForm');
     const formStatus = document.getElementById('form-status');
-    const isHR = document.documentElement.lang === 'hr';
 
     if (form) {
+        // Progressive enhancement: handle validation UI & focus routing via JS while keeping native attributes if JS fails
+        form.noValidate = true;
+
         // Sync ARIA validation state after user interaction (:user-invalid pattern)
         const syncFieldAria = (field) => {
             if (!('willValidate' in field) || !field.dataset.error) return;
@@ -473,7 +561,7 @@ document.addEventListener('DOMContentLoaded', function () {
         };
 
         form.addEventListener('blur', (e) => {
-            if (e.target.dataset && e.target.dataset.error) {
+            if (e.target.dataset && e.target.dataset.error && e.target.value !== '') {
                 syncFieldAria(e.target);
             }
         }, true);
@@ -484,25 +572,47 @@ document.addEventListener('DOMContentLoaded', function () {
             }
         });
 
-        form.addEventListener('invalid', (e) => {
-            syncFieldAria(e.target);
-        }, true);
-
         form.addEventListener('submit', function (e) {
             e.preventDefault();
-            const button = form.querySelector('.button');
+
+            // Validate required fields and route focus to the first invalid control (MWG forms)
+            const requiredFields = Array.from(form.querySelectorAll('[data-error]'));
+            let firstInvalid = null;
+            requiredFields.forEach((field) => {
+                syncFieldAria(field);
+                if (!field.validity.valid && !firstInvalid) {
+                    firstInvalid = field;
+                }
+            });
+
+            if (firstInvalid) {
+                firstInvalid.focus();
+                return;
+            }
+
+            const button = form.querySelector('button[type="submit"]');
             const originalText = button.textContent;
 
-            const setStatus = (msg) => {
-                button.textContent = msg;
-                if (formStatus) formStatus.textContent = msg;
+            const showBanner = (msg, isErr = false) => {
+                if (!formStatus) return;
+                formStatus.hidden = false;
+                formStatus.classList.toggle('is-error', isErr);
+                formStatus.textContent = msg;
             };
 
             // Visual & screen-reader feedback - processing
-            setStatus(isHR ? 'Slanje...' : 'Sending...');
+            button.textContent = isHR ? 'Slanje upita...' : 'Sending Inquiry...';
             button.disabled = true;
+            if (formStatus) formStatus.hidden = true;
 
             const formData = new FormData(form);
+            const emailField = form.querySelector('input[type="email"]');
+            if (emailField && emailField.value.trim()) {
+                formData.set('_replyto', emailField.value.trim());
+            }
+            if (gmapsInput && gmapsInput.value.trim()) {
+                formData.set('google_maps_link', resolveMapsUrl(gmapsInput.value.trim()));
+            }
 
             fetch(form.action, {
                 method: form.method,
@@ -512,38 +622,54 @@ document.addEventListener('DOMContentLoaded', function () {
                 }
             }).then(response => {
                 if (response.ok) {
-                    // Success feedback
-                    setStatus(isHR ? 'Upit zaprimljen' : 'Request Received');
-                    button.style.backgroundColor = 'var(--c2)';
-                    button.style.color = 'var(--c4)';
+                    showBanner(
+                        isHR
+                            ? 'Hvala vam! Vaš upit je uspješno poslan našem timu. Javit ćemo vam se u najkraćem roku.'
+                            : 'Thank you—your inquiry has been sent to our team. We will get back to you shortly.',
+                        false
+                    );
                     form.reset();
                     selectFields.forEach(s => s.classList.remove('has-value'));
+                    if (gmapsPreview) {
+                        gmapsPreview.hidden = true;
+                        gmapsPreview.textContent = '';
+                    }
                     form.querySelectorAll('[aria-invalid]').forEach(el => {
                         el.classList.remove('user-invalid-fallback');
                         el.removeAttribute('aria-invalid');
                         el.removeAttribute('aria-describedby');
                     });
                 } else {
-                    // Error feedback
                     response.json().then(data => {
-                        if (Object.hasOwn(data, 'errors')) {
-                            setStatus(data["errors"].map(error => error["message"]).join(", "));
+                        if (data && Object.hasOwn(data, 'errors')) {
+                            showBanner(data.errors.map(err => err.message).join(', '), true);
                         } else {
-                            setStatus(isHR ? 'Greška pri slanju' : 'Error sending message');
+                            showBanner(
+                                isHR
+                                    ? 'Došlo je do greške pri slanju. Molimo pokušajte ponovno ili nam pišite na info@villacarecollective.com.'
+                                    : 'Something went wrong while sending. Please try again or email info@villacarecollective.com.',
+                                true
+                            );
                         }
+                    }).catch(() => {
+                        showBanner(
+                            isHR
+                                ? 'Došlo je do greške pri slanju. Molimo pišite nam na info@villacarecollective.com.'
+                                : 'Unable to send right now. Please email us directly at info@villacarecollective.com.',
+                            true
+                        );
                     });
                 }
-            }).catch(error => {
-                setStatus(isHR ? 'Mrežna greška' : 'Network Error');
+            }).catch(() => {
+                showBanner(
+                    isHR
+                        ? 'Mrežna pogreška. Provjerite vezu ili nam pišite izravno na info@villacarecollective.com.'
+                        : 'Network error. Please check your connection or email us directly at info@villacarecollective.com.',
+                    true
+                );
             }).finally(() => {
-                // Reset button after 3 seconds
-                setTimeout(() => {
-                    button.textContent = originalText;
-                    if (formStatus) formStatus.textContent = '';
-                    button.style.backgroundColor = '';
-                    button.style.color = '';
-                    button.disabled = false;
-                }, 3000);
+                button.textContent = originalText;
+                button.disabled = false;
             });
         });
     }
