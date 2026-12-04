@@ -2141,6 +2141,7 @@ h3 {
 /* Subpage Hero */
 .service-hero {
     padding: clamp(2.5rem, 5vw, 4.5rem) 0 clamp(3.5rem, 6vw, 5.5rem);
+    border-block-end: 1px solid rgba(191, 161, 121, 0.18);
 }
 
 .service-hero-grid {
